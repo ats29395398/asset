@@ -1,4 +1,700 @@
-<div class="max-widget-hualien-ipod" id="mwHualienIpod">
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>鍾靈允 — 個人履歷與互動作品集</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --desk-bg: #F3F1EC;
+      --paper-bg: #FFFFFF;
+      --ink: #1A1A1A;
+      --ink-muted: #5C5954;
+      --accent: #C85A32;
+      --sage: #2E5A44;
+      --hairline: #E5E2DC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      background-color: var(--desk-bg);
+      color: var(--ink);
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      padding: 32px 16px;
+      overflow-x: hidden;
+    }
+    .font-serif-tc { font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif; }
+    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    .a4-canvas {
+      width: 210mm;
+      max-width: 100%;
+      min-height: 297mm;
+      background: var(--paper-bg);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      padding: 18mm 18mm 22mm 18mm;
+      margin: 0 auto;
+    }
+    .rich-content h2 { font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif; font-size: 1.25rem; font-weight: 700; border-bottom: 1px solid var(--hairline); padding-bottom: 0.35rem; margin: 0.25rem 0 0.65rem 0; }
+    .rich-content h3 { font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif; font-size: 1.05rem; font-weight: 700; margin: 0.5rem 0 0.35rem 0; }
+    .rich-content p { margin: 0.35rem 0; }
+    .rich-content ul { list-style-type: disc; padding-left: 1.35rem; margin: 0.35rem 0; }
+    .rich-content ol { list-style-type: decimal; padding-left: 1.35rem; margin: 0.35rem 0; }
+    .rich-content blockquote { border-left: 3px solid var(--accent); padding: 0.35rem 0.85rem; background: #FAF8F5; color: var(--ink-muted); font-style: italic; margin: 0.55rem 0; }
+    .rich-content a { color: var(--accent); text-decoration: underline; }
+    .rich-content img { max-width: 100%; height: auto; border-radius: 8px; margin: 0.5rem 0; border: 1px solid var(--hairline); }
+    @media (max-width: 768px) {
+      body { padding: 0; background: #FFFFFF; }
+      .a4-canvas { width: 100% !important; min-height: auto; padding: 20px 16px 32px 16px !important; box-shadow: none; border: none; }
+    }
+    @media print {
+      @page { size: A4 portrait; margin: 12mm; }
+      body { background: #FFFFFF !important; padding: 0 !important; }
+      .a4-canvas { width: 100% !important; box-shadow: none !important; border: none !important; padding: 0 !important; }
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <main class="a4-canvas space-y-3">
+
+          <div class="header-flex flex items-center justify-between gap-6 py-2">
+            <div class="space-y-1.5 flex-1 min-w-0">
+              <h1 class="font-serif-tc text-3xl sm:text-4xl font-bold tracking-tight text-[var(--ink)]">鍾靈允</h1>
+              <div class="text-sm font-medium text-[var(--accent)]">Ling-Yeun Chung (Max) · 國立臺北商業大學 應用外語系</div>
+              <p class="text-xs sm:text-sm text-[var(--ink-muted)] leading-relaxed">多益 985 分｜AI 協作系統與流程自動化｜多媒體影音製作</p>
+              <div class="flex flex-wrap gap-1.5 pt-1"><span style="border:1px solid var(--hairline); background:#FAF9F6; padding:2px 8px; border-radius:4px; font-size:11px; font-family:'JetBrains Mono',monospace;">TOEIC 985</span><span style="border:1px solid var(--hairline); background:#FAF9F6; padding:2px 8px; border-radius:4px; font-size:11px; font-family:'JetBrains Mono',monospace;">Google Apps Script</span><span style="border:1px solid var(--hairline); background:#FAF9F6; padding:2px 8px; border-radius:4px; font-size:11px; font-family:'JetBrains Mono',monospace;">Make.com</span><span style="border:1px solid var(--hairline); background:#FAF9F6; padding:2px 8px; border-radius:4px; font-size:11px; font-family:'JetBrains Mono',monospace;">雙語Podcast</span></div>
+              <div class="text-[11px] font-mono-code text-[var(--ink-muted)] pt-1">Taipei, Taiwan · 雙語溝通 / 系統開發 / 影音製作</div>
+            </div>
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' fill='%23F3F1EC'/%3E%3Crect x='35' y='145' width='170' height='110' rx='55' fill='%231A1A1A'/%3E%3Cpath d='M92 145 L120 198 L148 145' fill='%23FFFFFF'/%3E%3Crect x='76' y='44' width='88' height='104' rx='44' fill='%23F3D2B3'/%3E%3Cpath d='M70 82 C70 32 170 32 170 82 C164 60 142 54 120 60 C98 54 76 60 70 82 Z' fill='%232B2623'/%3E%3Crect x='84' y='82' width='28' height='20' rx='5' fill='none' stroke='%231A1A1A' stroke-width='3'/%3E%3Crect x='128' y='82' width='28' height='20' rx='5' fill='none' stroke='%231A1A1A' stroke-width='3'/%3E%3Cline x1='112' y1='91' x2='128' y2='91' stroke='%231A1A1A' stroke-width='3'/%3E%3Ccircle cx='98' cy='92' r='3' fill='%231A1A1A'/%3E%3Ccircle cx='142' cy='92' r='3' fill='%231A1A1A'/%3E%3Cpath d='M106 122 Q120 132 134 122' fill='none' stroke='%231A1A1A' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" alt="鍾靈允" class="w-24 h-24 sm:w-28 sm:h-28 object-cover rounded-xl border border-[#E5E2DC] flex-shrink-0" />
+          </div>
+        
+<div style="padding:8px 0;"><div style="border-top:2px solid var(--ink); border-bottom:1px solid var(--ink); height:4px;"></div></div>
+
+          <div class="responsive-split grid grid-cols-1 md:grid-cols-[35fr_65fr] gap-6 py-2">
+            <div class="space-y-2 min-w-0">
+              <h3 class="font-serif-tc text-base sm:text-lg font-bold border-b border-[var(--hairline)] pb-1 text-[var(--ink)]">核心專長</h3>
+              <div class="rich-content text-xs sm:text-sm leading-relaxed text-[var(--ink)]/90"><ul>
+            <li><strong>多益測驗 L&amp;R 985 分</strong></li>
+            <li><strong>台師大 EMI TA 能力認證 (英語授課)</strong></li>
+            <li><strong>電腦軟體應用丙級</strong></li>
+            <li><strong>會計人工記帳丙級</strong></li>
+            <li><strong>人身保險 &amp; 投資型保險業務員資格</strong></li>
+            <li><strong>技術協作：</strong>Google Apps Script、Make、WordPress、Python AI 爬蟲</li>
+            <li><strong>多媒體製作：</strong>Podcast 實務經驗、長短影片、音樂製作</li>
+          </ul></div>
+            </div>
+            <div class="space-y-2 min-w-0">
+              <h3 class="font-serif-tc text-base sm:text-lg font-bold border-b border-[var(--hairline)] pb-1 text-[var(--ink)]">職場與專案經歷</h3>
+              <div class="rich-content text-xs sm:text-sm leading-relaxed text-[var(--ink)]/90"><ul>
+            <li><strong>標準語文有限公司｜網頁設計 / 翻譯 / 剪輯（2024–25實習，25年8月起正職至今）</strong><br>- 協助設計與維護公司雙語官網<br>- 架設測驗成績查詢系統<br>- 24-26年參與花蓮英語培力計畫，助教 / 影音後製<br>- 24-26年參與國防大學暑期夏令營，英文教師<br>- 台中文化資產處雙語導覽課程<br>- 中山科學研究院派駐專案</li>
+            <li><strong>跨領域雙語教學與保密專案支援（2024–2026）</strong><br>三次參與花蓮英語培力計畫實地助教、三次擔任國防大學暑期英語夏令營教師、臺中文化資產雙語導覽督課，並具備中山科學研究院駐地專案支援資歷。</li>
+            <li><strong>台灣生物產業發展協會｜註冊組專員（2025/3月–8月）</strong><br>統籌逾 1,000 筆註冊資料與網站布置；於南港展覽館 Bio Asia 2025 現場提供雙語貴賓支援；以 AI 撰寫 Python 爬蟲自動整併商工公開名錄，將 3 天人工蒐集縮短至 1 天校對。</li>
+          </ul></div>
+            </div>
+          </div>
+        
+
+          <div class="py-1.5 space-y-1.5">
+            <h2 class="font-serif-tc text-lg sm:text-xl font-bold border-b border-[var(--hairline)] pb-1.5 text-[var(--ink)]">成績查詢系統 Demo</h2>
+            <div class="rich-content text-sm leading-relaxed text-[var(--ink)]/90"><p>我曾製作 Line 官方帳號自動成績查詢系統，學員做完測驗，成績存入雲端後，隨時隨地可透過 Line 自動查詢成績，您可操作下方的模擬體驗。</p></div>
+          </div>
+        
+<div class="custom-html-sandbox py-1" data-custom-id="blk_custom_lineflow"><div class="max-widget-lineflow" id="mwLineFlowWidget">
+  <style>
+    .max-widget-lineflow {
+      --bg-paper: #FAF8F5;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F3EFEA;
+      --ink-main: #1E1D1B;
+      --ink-muted: #5C5852;
+      --accent-terra: #C85A32;
+      --accent-sage: #2E5A44;
+      --line-green: #06C755;
+      --line-green-dark: #256B45;
+      --line-chat-bg: #DCE8DF;
+      --line-bubble-user: #8CE69E;
+      --border-hairline: #E5E0D8;
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-main);
+      background: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 14px 16px;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      box-sizing: border-box;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .max-widget-lineflow *, .max-widget-lineflow *::before, .max-widget-lineflow *::after { box-sizing: border-box; }
+    .max-widget-lineflow .mw-pipeline-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 8px;
+      padding: 10px 12px 12px;
+      margin-bottom: 12px;
+      width: 100%;
+    }
+    .max-widget-lineflow .mw-section-label {
+      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;
+      font-size: 10px;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .max-widget-lineflow .mw-step-badge {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      padding: 1px 8px;
+      border-radius: 6px;
+      color: var(--accent-sage);
+      font-weight: 600;
+    }
+    .max-widget-lineflow .mw-orbit-stage {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+      align-items: start;
+      padding: 6px 6px 22px;
+    }
+    .max-widget-lineflow .mw-signal-track {
+      position: absolute;
+      top: 33px;
+      left: 10%;
+      right: 10%;
+      height: 2px;
+      background: repeating-linear-gradient(to right, #CFC8BC 0, #CFC8BC 5px, transparent 5px, transparent 9px);
+      z-index: 1;
+      pointer-events: none;
+    }
+    .max-widget-lineflow .mw-signal-pulse {
+      position: absolute;
+      top: -4px;
+      left: 0%;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent-terra);
+      box-shadow: 0 0 0 4px rgba(200, 90, 50, 0.22);
+      opacity: 0;
+      transition: left 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease;
+    }
+    .max-widget-lineflow .mw-signal-pulse.is-visible { opacity: 1; }
+    .max-widget-lineflow .mw-return-loop {
+      position: absolute;
+      left: 10%;
+      right: 10%;
+      bottom: 4px;
+      height: 14px;
+      border-left: 1.5px dashed #A3B8AA;
+      border-right: 1.5px dashed #A3B8AA;
+      border-bottom: 1.5px dashed #A3B8AA;
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+      pointer-events: none;
+      z-index: 1;
+      transition: border-color 0.3s ease;
+    }
+    .max-widget-lineflow .mw-return-loop::before {
+      content: '▲';
+      position: absolute;
+      top: -7px;
+      left: -5.5px;
+      font-size: 9px;
+      line-height: 1;
+      color: #8CA695;
+    }
+    .max-widget-lineflow .mw-return-loop-tag {
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--bg-subtle);
+      padding: 0 6px;
+      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;
+      font-size: 9.5px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+    .max-widget-lineflow .mw-return-loop.is-returning { border-color: var(--line-green); border-style: solid; }
+    .max-widget-lineflow .mw-return-loop.is-returning::before { color: var(--line-green); }
+    .max-widget-lineflow .mw-return-loop.is-returning .mw-return-loop-tag { color: var(--line-green-dark); font-weight: 700; }
+    .max-widget-lineflow .mw-node-col {
+      position: relative;
+      z-index: 2;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .max-widget-lineflow .mw-circle-node {
+      width: 54px;
+      height: 54px;
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      background: var(--bg-card);
+      border: 1.5px solid #D8D1C5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      flex-shrink: 0;
+      transition: all 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 2px 6px rgba(30, 29, 27, 0.05);
+    }
+    .max-widget-lineflow .mw-circle-node img,
+    .max-widget-lineflow .mw-circle-node svg { width: 27px; height: 27px; object-fit: contain; display: block; }
+    .max-widget-lineflow .mw-circle-node.is-active {
+      border-color: var(--accent-terra);
+      transform: scale(1.08);
+      box-shadow: 0 0 0 4px rgba(200, 90, 50, 0.16);
+    }
+    .max-widget-lineflow .mw-circle-node.is-done {
+      border-color: var(--line-green-dark);
+      box-shadow: 0 0 0 3px rgba(6, 199, 85, 0.16);
+    }
+    .max-widget-lineflow .mw-circle-node.is-ignored {
+      border-color: #A8A29A;
+      background: #ECE8E1;
+      animation: mwShake 0.36s ease;
+    }
+    @keyframes mwShake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+    .max-widget-lineflow .mw-node-label { margin-top: 6px; font-size: 11px; font-weight: 700; color: var(--ink-main); line-height: 1.25; }
+    .max-widget-lineflow .mw-node-sub { font-size: 10px; color: var(--ink-muted); line-height: 1.2; margin-top: 1px; }
+    .max-widget-lineflow .mw-float-tag {
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 999px;
+      pointer-events: none;
+      opacity: 0;
+      transition: all 0.28s ease;
+      z-index: 5;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+    .max-widget-lineflow .mw-float-tag.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .max-widget-lineflow .mw-float-tag.is-gray { background: #E2DDD5; color: #5C5852; border: 1px solid #C8C1B6; }
+    .max-widget-lineflow .mw-float-tag.is-terra { background: var(--accent-terra); color: #FFFFFF; }
+    .max-widget-lineflow .mw-float-tag.is-green { background: var(--line-green-dark); color: #FFFFFF; }
+    .max-widget-lineflow .mw-chat-shell {
+      background: var(--bg-card);
+      border: 1px solid #C6D8CC;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+    .max-widget-lineflow .mw-chat-topbar {
+      background: var(--line-green-dark);
+      color: #FFFFFF;
+      padding: 7px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .max-widget-lineflow .mw-bot-identity { display: flex; align-items: center; justify-content: space-between; gap: 7px; width: 100%; }
+    .max-widget-lineflow .mw-bot-left { display: flex; align-items: center; gap: 7px; }
+    .max-widget-lineflow .mw-line-shield {
+      width: 18px;
+      height: 18px;
+      border-radius: 5px;
+      background: var(--line-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .max-widget-lineflow .mw-bot-name { font-size: 13px; font-weight: 700; color: #FFFFFF; }
+    .max-widget-lineflow .mw-bot-tag {
+      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;
+      font-size: 9.5px;
+      color: #E8F8EE;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 4px;
+      padding: 2px 6px;
+    }
+    .max-widget-lineflow .mw-chat-stream {
+      padding: 10px 12px;
+      height: 195px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--line-chat-bg);
+    }
+    .max-widget-lineflow .mw-msg-row { display: flex; flex-direction: column; max-width: 88%; }
+    .max-widget-lineflow .mw-msg-row.is-user { align-self: flex-end; align-items: flex-end; }
+    .max-widget-lineflow .mw-msg-row.is-bot { align-self: flex-start; align-items: flex-start; }
+    .max-widget-lineflow .mw-msg-sender { font-family: 'JetBrains Mono', 'Noto Sans TC', monospace; font-size: 9.5px; color: #3D5446; margin-bottom: 2px; }
+    .max-widget-lineflow .mw-bubble {
+      padding: 7px 11px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      word-break: break-word;
+      box-shadow: 0 1px 2px rgba(30, 29, 27, 0.06);
+    }
+    .max-widget-lineflow .mw-msg-row.is-user .mw-bubble { background: var(--line-bubble-user); color: #14291C; font-weight: 500; border-bottom-right-radius: 3px; }
+    .max-widget-lineflow .mw-msg-row.is-bot .mw-bubble { background: #FFFFFF; color: var(--ink-main); border-bottom-left-radius: 3px; }
+    .max-widget-lineflow .mw-report-card { margin-top: 5px; background: #FFFFFF; border: 1px solid #C6D8CC; border-radius: 8px; padding: 8px 10px; width: 100%; }
+    .max-widget-lineflow .mw-report-head {
+      font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--line-green-dark);
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 4px;
+      margin-bottom: 5px;
+    }
+    .max-widget-lineflow .mw-report-flex { display: flex; align-items: center; gap: 10px; }
+    .max-widget-lineflow .mw-radar-wrap { width: 130px; flex-shrink: 0; background: var(--bg-paper); border: 1px solid var(--border-hairline); border-radius: 6px; padding: 3px; }
+    .max-widget-lineflow .mw-radar-wrap svg { width: 100%; height: auto; display: block; }
+    .max-widget-lineflow .mw-report-meta { font-size: 11px; color: var(--ink-muted); line-height: 1.45; }
+    .max-widget-lineflow .mw-report-score-pill { display: inline-block; background: #E8F8EE; color: var(--line-green-dark); font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-bottom: 4px; }
+    .max-widget-lineflow .mw-hint-bar { background: #EEF5F0; border-top: 1px solid #D3E3D8; padding: 4px 12px; font-size: 11px; color: #365241; }
+    .max-widget-lineflow .mw-hint-bar strong { color: var(--line-green-dark); font-weight: 700; }
+    .max-widget-lineflow .mw-input-area { display: flex; gap: 6px; padding: 7px 10px; background: #FFFFFF; border-top: 1px solid #D3E3D8; width: 100%; }
+    .max-widget-lineflow .mw-input {
+      flex: 1 1 auto;
+      min-width: 0;
+      font-size: 13px;
+      color: var(--ink-main);
+      background: #F6FAF7;
+      border: 1px solid #C6D8CC;
+      border-radius: 18px;
+      padding: 6px 12px;
+      outline: none;
+    }
+    .max-widget-lineflow .mw-send-btn {
+      flex: 0 0 auto;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--line-green);
+      border: none;
+      border-radius: 18px;
+      padding: 6px 14px;
+      cursor: pointer;
+    }
+    .max-widget-lineflow .mw-send-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    @media (max-width: 639px) {
+      .max-widget-lineflow { padding: 10px; }
+      .max-widget-lineflow .mw-orbit-stage { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 18px; column-gap: 4px; padding: 8px 2px 6px; }
+      .max-widget-lineflow .mw-signal-track { display: none; }
+      .max-widget-lineflow .mw-col-1 { grid-column: 1; grid-row: 1; }
+      .max-widget-lineflow .mw-col-2 { grid-column: 2; grid-row: 1; }
+      .max-widget-lineflow .mw-col-3 { grid-column: 3; grid-row: 1; }
+      .max-widget-lineflow .mw-col-4 { grid-column: 3; grid-row: 2; }
+      .max-widget-lineflow .mw-col-5 { grid-column: 2; grid-row: 2; }
+      .max-widget-lineflow .mw-return-loop {
+        left: 16%; right: auto; top: 66px; bottom: 42px; width: 24%; height: auto;
+        border-right: none; border-top: none; border-left: 1.5px dashed #A3B8AA; border-bottom: 1.5px dashed #A3B8AA;
+        border-bottom-left-radius: 10px; border-bottom-right-radius: 0;
+      }
+      .max-widget-lineflow .mw-return-loop::before { top: -6px; left: -5.5px; }
+      .max-widget-lineflow .mw-return-loop-tag { bottom: -9px; left: 4px; transform: none; font-size: 9px; padding: 0 4px; }
+      .max-widget-lineflow .mw-circle-node { width: 46px; height: 46px; }
+      .max-widget-lineflow .mw-circle-node svg { width: 23px; height: 23px; }
+      .max-widget-lineflow .mw-bot-identity { flex-direction: column; align-items: flex-start; gap: 4px; }
+      .max-widget-lineflow .mw-report-flex { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+
+  <div class="mw-pipeline-box">
+    <div class="mw-section-label">
+      <span>SIGNAL PIPELINE / 訊號迴路</span>
+      <span class="mw-step-badge" data-role="stage-badge">步驟 1/2：等待指令</span>
+    </div>
+    <div class="mw-orbit-stage">
+      <div class="mw-signal-track"><div class="mw-signal-pulse" data-role="signal-pulse"></div></div>
+      <div class="mw-return-loop" data-role="return-loop"><span class="mw-return-loop-tag" data-role="return-tag">回傳 LINE 推播</span></div>
+      <div class="mw-node-col mw-col-1"><span class="mw-float-tag" data-tag="line-in"></span><div class="mw-circle-node" data-node="line-in"></div><div class="mw-node-label">官方 LINE</div><div class="mw-node-sub">檢測「查詢成績」</div></div>
+      <div class="mw-node-col mw-col-2"><span class="mw-float-tag" data-tag="make-check"></span><div class="mw-circle-node" data-node="make-check"></div><div class="mw-node-label">Make.com</div><div class="mw-node-sub">收姓名判有無成績</div></div>
+      <div class="mw-node-col mw-col-3"><span class="mw-float-tag" data-tag="gsheet"></span><div class="mw-circle-node" data-node="gsheet"></div><div class="mw-node-label">Google 試算表</div><div class="mw-node-sub">成績資料庫</div></div>
+      <div class="mw-node-col mw-col-4"><span class="mw-float-tag" data-tag="quickchart"></span><div class="mw-circle-node" data-node="quickchart"></div><div class="mw-node-label">QuickChart</div><div class="mw-node-sub">產生五力分析圖</div></div>
+      <div class="mw-node-col mw-col-5"><span class="mw-float-tag" data-tag="make-format"></span><div class="mw-circle-node" data-node="make-format"></div><div class="mw-node-label">Make.com</div><div class="mw-node-sub">加工回傳訊息</div></div>
+    </div>
+  </div>
+
+  <div class="mw-chat-shell">
+    <div class="mw-chat-topbar">
+      <div class="mw-bot-identity">
+        <div class="mw-bot-left"><span class="mw-line-shield" data-role="header-logo"></span><span class="mw-bot-name">成績查詢小幫手</span></div>
+        <span class="mw-bot-tag">僅供體驗模擬 · 輸入文字將會蒐集至後台紀錄</span>
+      </div>
+    </div>
+    <div class="mw-chat-stream" data-role="chat-stream"></div>
+    <div class="mw-hint-bar" data-role="hint-bar"><span>提示：已預填 <strong>「查詢成績」</strong>，直接按傳送</span></div>
+    <form class="mw-input-area" data-role="chat-form">
+      <input type="text" class="mw-input" data-role="chat-input" value="查詢成績" placeholder="請輸入指令..." autocomplete="off" />
+      <button type="submit" class="mw-send-btn" data-role="send-btn">傳送</button>
+    </form>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById('mwLineFlowWidget');
+      if (!root) return;
+      var DEMO_CONFIG = {
+        triggerKeyword: '查詢成績',
+        askNameReply: '您好，已收到查詢成績請求，請輸入姓名!(輸入文字)',
+        namePlaceholder: '請輸入任意姓名...',
+        radarLabels: ['聽力', '口語', '閱讀', '字彙', '跨文化'],
+        radarScores: [88, 82, 91, 79, 94],
+        teacherComment: '口語與跨文化反應敏銳，建議持續透過雙語跟讀強化高階字彙。',
+        logging: {
+          enabled: true,
+          webhookUrl: 'https://script.google.com/macros/s/AKfycbzbNZ9FyZFKWqI2WDdCkRziA7_u6GCNi3tuGF1FUycKBueWemglJwamQd1lnKgsGbc/exec',
+          token: 'max_lineflow_2026',
+          storageKey: 'mw_lineflow_input_logs',
+          cooldownMs: 2000,
+          maxPerSession: 8
+        }
+      };
+      var sessionId = 'sess_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
+      var collectedLogs = [];
+      var lastLogTime = 0;
+
+      function recordLog(stage, inputText) {
+        if (!DEMO_CONFIG.logging.enabled) return;
+        var now = Date.now();
+        if (now - lastLogTime < DEMO_CONFIG.logging.cooldownMs) return;
+        if (collectedLogs.length >= DEMO_CONFIG.logging.maxPerSession) return;
+        lastLogTime = now;
+        var payload = {
+          token: DEMO_CONFIG.logging.token,
+          sessionId: sessionId,
+          timestamp: new Date().toISOString(),
+          stage: stage,
+          inputText: String(inputText || '').slice(0, 40),
+          userAgent: navigator.userAgent
+        };
+        collectedLogs.push(payload);
+        if (DEMO_CONFIG.logging.webhookUrl) {
+          try {
+            fetch(DEMO_CONFIG.logging.webhookUrl, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(payload)
+            }).catch(function () {});
+          } catch (e) {}
+        }
+      }
+
+      var LOGOS = {
+        line: '<svg viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#06C755"/><path d="M29 16.6c0-4.9-4.9-8.9-11-8.9S7 11.7 7 16.6c0 4.4 3.9 8.1 9.2 8.8.4.1.8.3.9.7.1.3.1.8 0 1.2l-.2 1c-.1.3-.3 1.2 1.1.7 1.4-.5 7.4-4.4 10.1-7.5 1.9-2 2.9-4 2.9-5.1z" fill="#FFF"/><text x="18" y="19.3" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="6.8" fill="#06C755">LINE</text></svg>',
+        make: '<svg viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#6D00CC"/><rect x="8.5" y="11" width="4.2" height="14" rx="1.2" transform="rotate(-12 10.6 18)" fill="#FF4F8B"/><rect x="15.8" y="10" width="4.2" height="16" rx="1.2" fill="#B538FF"/><rect x="23" y="11" width="4.2" height="14" rx="1.2" fill="#FFFFFF"/></svg>',
+        gsheet: '<svg viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#0F9D58"/><rect x="10" y="9" width="16" height="18" rx="2" fill="#FFF"/><line x1="13" y1="15" x2="23" y2="15" stroke="#0F9D58" stroke-width="1.8"/><line x1="13" y1="19" x2="23" y2="19" stroke="#0F9D58" stroke-width="1.8"/><line x1="13" y1="23" x2="23" y2="23" stroke="#0F9D58" stroke-width="1.8"/><line x1="17.5" y1="13" x2="17.5" y2="24" stroke="#0F9D58" stroke-width="1.8"/></svg>',
+        quickchart: '<svg viewBox="0 0 36 36"><rect width="36" height="36" rx="8" fill="#2563EB"/><polygon points="18,8 27,14.5 23.5,25.5 12.5,25.5 9,14.5" fill="none" stroke="#93C5FD" stroke-width="1.6"/><polygon points="18,11 24.5,15.5 21.5,23.5 14,22.5 11.5,15" fill="rgba(255,255,255,0.85)"/></svg>'
+      };
+
+      var map = { 'line-in': 'line', 'make-check': 'make', 'gsheet': 'gsheet', 'quickchart': 'quickchart', 'make-format': 'make' };
+      Object.keys(map).forEach(function (k) {
+        var el = root.querySelector('[data-node="' + k + '"]');
+        if (el) el.innerHTML = LOGOS[map[k]];
+      });
+      var hLogo = root.querySelector('[data-role="header-logo"]');
+      if (hLogo) hLogo.innerHTML = '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M20 11.2c0-3.6-3.6-6.5-8-6.5s-8 2.9-8 6.5c0 3.2 2.8 5.9 6.7 6.4.3.1.6.2.7.5.1.2 0 .6 0 .9l-.2.7c-.1.2-.2.9.8.5 1-.4 5.4-3.2 7.4-5.5 1.4-1.5 2.1-2.9 2.1-3.5z" fill="#FFF"/></svg>';
+
+      var state = 'WAIT_TRIGGER';
+      var timers = [];
+      var chatStream = root.querySelector('[data-role="chat-stream"]');
+      var chatForm = root.querySelector('[data-role="chat-form"]');
+      var chatInput = root.querySelector('[data-role="chat-input"]');
+      var sendBtn = root.querySelector('[data-role="send-btn"]');
+      var hintBar = root.querySelector('[data-role="hint-bar"]');
+      var stageBadge = root.querySelector('[data-role="stage-badge"]');
+      var signalPulse = root.querySelector('[data-role="signal-pulse"]');
+      var returnLoop = root.querySelector('[data-role="return-loop"]');
+      var returnTag = root.querySelector('[data-role="return-tag"]');
+
+      function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+      function moveSignal(pct) { if (signalPulse) { signalPulse.classList.add('is-visible'); signalPulse.style.left = pct + '%'; } }
+      function resetNodes() {
+        root.querySelectorAll('.mw-circle-node').forEach(function (el) { el.classList.remove('is-active', 'is-done', 'is-ignored'); });
+        root.querySelectorAll('.mw-float-tag').forEach(function (t) { t.className = 'mw-float-tag'; t.textContent = ''; });
+        if (signalPulse) { signalPulse.classList.remove('is-visible'); signalPulse.style.left = '0%'; }
+        if (returnLoop) returnLoop.classList.remove('is-returning');
+        if (returnTag) returnTag.textContent = '回傳 LINE 推播';
+      }
+      function setNode(key, cls, txt, tone) {
+        var n = root.querySelector('[data-node="' + key + '"]');
+        var t = root.querySelector('[data-tag="' + key + '"]');
+        if (n) { n.classList.remove('is-active', 'is-done', 'is-ignored'); if (cls) n.classList.add(cls); }
+        if (t && txt) { t.textContent = txt; t.className = 'mw-float-tag show ' + (tone || 'is-terra'); }
+      }
+      function addMsg(sender, text, extra) {
+        var row = document.createElement('div');
+        row.className = 'mw-msg-row ' + (sender === 'user' ? 'is-user' : 'is-bot');
+        var lbl = document.createElement('div');
+        lbl.className = 'mw-msg-sender';
+        lbl.textContent = sender === 'user' ? '學員 / 訪客' : 'LINE 官方帳號';
+        var bub = document.createElement('div');
+        bub.className = 'mw-bubble';
+        bub.textContent = text;
+        row.appendChild(lbl);
+        row.appendChild(bub);
+        if (extra) {
+          var w = document.createElement('div');
+          w.style.width = '100%';
+          w.innerHTML = extra;
+          row.appendChild(w);
+        }
+        chatStream.appendChild(row);
+        chatStream.scrollTop = chatStream.scrollHeight;
+      }
+      function radarSvg(scores, labels) {
+        var cx = 95, cy = 85, maxR = 48, total = 5;
+        var grids = [0.33, 0.66, 1].map(function (lv) {
+          var pts = [];
+          for (var i = 0; i < total; i++) {
+            var a = (Math.PI * 2 * i) / total - Math.PI / 2;
+            pts.push((cx + maxR * lv * Math.cos(a)).toFixed(1) + ',' + (cy + maxR * lv * Math.sin(a)).toFixed(1));
+          }
+          return '<polygon points="' + pts.join(' ') + '" fill="none" stroke="#DCE5DE" stroke-width="1"/>';
+        }).join('');
+        var axes = '', dPts = [], dots = '', txts = '';
+        for (var i = 0; i < total; i++) {
+          var a = (Math.PI * 2 * i) / total - Math.PI / 2;
+          axes += '<line x1="' + cx + '" y1="' + cy + '" x2="' + (cx + maxR * Math.cos(a)).toFixed(1) + '" y2="' + (cy + maxR * Math.sin(a)).toFixed(1) + '" stroke="#DCE5DE" stroke-width="1"/>';
+          var r = maxR * (scores[i] / 100);
+          var px = cx + r * Math.cos(a), py = cy + r * Math.sin(a);
+          dPts.push(px.toFixed(1) + ',' + py.toFixed(1));
+          dots += '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="3" fill="#06C755"/>';
+          var lx = cx + (maxR + 17) * Math.cos(a), ly = cy + (maxR + 14) * Math.sin(a);
+          var anc = Math.abs(Math.cos(a)) < 0.2 ? 'middle' : (Math.cos(a) > 0 ? 'start' : 'end');
+          txts += '<text x="' + lx.toFixed(1) + '" y="' + (ly + 3).toFixed(1) + '" text-anchor="' + anc + '" font-size="8.5" fill="#1E1D1B">' + labels[i] + scores[i] + '</text>';
+        }
+        return '<svg viewBox="0 0 190 170" xmlns="http://www.w3.org/2000/svg">' + grids + axes + '<polygon points="' + dPts.join(' ') + '" fill="rgba(6,199,85,0.24)" stroke="#256B45" stroke-width="1.8"/>' + dots + txts + '</svg>';
+      }
+      function esc(s) { return s.replace(/[&<>"']/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]; }); }
+      function runSeq(name) {
+        state = 'PROCESSING'; sendBtn.disabled = true; chatInput.disabled = true;
+        stageBadge.textContent = '訊號傳遞中...';
+        moveSignal(25); setNode('make-check', 'is-active', '收到姓名...', 'is-terra');
+        timers.push(setTimeout(function () { setNode('make-check', 'is-done', '有無成績？有 ✓', 'is-green'); moveSignal(50); setNode('gsheet', 'is-active', '撈取分數...', 'is-terra'); }, 600));
+        timers.push(setTimeout(function () { setNode('gsheet', 'is-done', '已取得資料', 'is-green'); moveSignal(75); setNode('quickchart', 'is-active', '繪製五力圖...', 'is-terra'); }, 1200));
+        timers.push(setTimeout(function () { setNode('quickchart', 'is-done', '圖表完成', 'is-green'); moveSignal(98); setNode('make-format', 'is-active', '加工訊息...', 'is-terra'); }, 1800));
+        timers.push(setTimeout(function () {
+          setNode('make-format', 'is-done', '傳回 LINE ↗', 'is-green');
+          if (signalPulse) signalPulse.classList.remove('is-visible');
+          if (returnLoop) returnLoop.classList.add('is-returning');
+          if (returnTag) returnTag.textContent = '訊號直通回 LINE ✓';
+          setNode('line-in', 'is-active', '推播成績中...', 'is-terra');
+        }, 2350));
+        timers.push(setTimeout(function () {
+          setNode('line-in', 'is-done', '已送出成績 ✓', 'is-green');
+          var avg = Math.round(DEMO_CONFIG.radarScores.reduce(function (a, b) { return a + b; }, 0) / 5);
+          var card = '<div class="mw-report-card"><div class="mw-report-head">' + esc(name) + ' 同學｜測驗成績與五力分析</div><div class="mw-report-flex"><div class="mw-radar-wrap">' + radarSvg(DEMO_CONFIG.radarScores, DEMO_CONFIG.radarLabels) + '</div><div class="mw-report-meta"><div class="mw-report-score-pill">綜合平均：' + avg + ' 分</div><br>' + esc(DEMO_CONFIG.teacherComment) + '</div></div></div>';
+          addMsg('bot', '查詢完成！「' + name + '」的本期測驗成績與五力分析圖如下：', card);
+          state = 'DONE'; sendBtn.disabled = false; chatInput.disabled = false;
+          chatInput.value = DEMO_CONFIG.triggerKeyword;
+          stageBadge.textContent = '完成：可再次輸入「查詢成績」重玩';
+          hintBar.innerHTML = '<span>流程結束！已為您預填 <strong>「查詢成績」</strong>，按傳送可再玩一次</span>';
+        }, 2900));
+      }
+
+      clearTimers(); resetNodes(); chatStream.innerHTML = '';
+      addMsg('bot', '歡迎使用成績查詢系統！請在下方輸入並傳送「查詢成績」啟動流程。');
+
+      chatForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var txt = chatInput.value.trim();
+        if (!txt || state === 'PROCESSING') return;
+        addMsg('user', txt);
+        if (state === 'DONE') { resetNodes(); state = 'WAIT_TRIGGER'; }
+        if (state === 'WAIT_TRIGGER') {
+          if (txt === DEMO_CONFIG.triggerKeyword) {
+            recordLog('TRIGGER_STEP', txt);
+            moveSignal(2); setNode('line-in', 'is-done', '請求姓名', 'is-green');
+            state = 'WAIT_NAME'; stageBadge.textContent = '步驟 2/2：等待輸入姓名';
+            chatInput.value = ''; chatInput.placeholder = DEMO_CONFIG.namePlaceholder;
+            hintBar.innerHTML = '<span>提示：請在下方輸入<strong>任意姓名</strong>後按傳送</span>';
+            timers.push(setTimeout(function () { addMsg('bot', DEMO_CONFIG.askNameReply); chatInput.focus(); }, 220));
+          } else {
+            recordLog('IGNORED_INPUT', txt);
+            setNode('line-in', 'is-ignored', '毫無反應', 'is-gray');
+            chatInput.value = DEMO_CONFIG.triggerKeyword;
+          }
+          return;
+        }
+        if (state === 'WAIT_NAME') {
+          recordLog('STUDENT_NAME_STEP', txt);
+          runSeq(txt);
+        }
+      });
+    })();
+  </script>
+</div></div>
+<div class="custom-html-sandbox py-1" data-custom-id="htm_mximmxa9_cb3p"><div class="mw-mini-card" id="mwMiniDemo">
+  <style>
+    .mw-mini-card { background:#FAF8F5; border:1px solid #E5E0D8; border-radius:10px; padding:16px; font-family:'Noto Sans TC',sans-serif; }
+    .mw-mini-btn { background:#C85A32; color:#fff; border:none; padding:6px 14px; border-radius:6px; cursor:pointer; font-size:12px; font-weight:600; }
+  </style>
+  <div style="font-weight:700; margin-bottom:6px;">局部互動測試積木</div>
+  <p style="font-size:12px; color:#5C5852; margin:0 0 10px 0;">可把在其他視窗寫好的互動 HTML 直接貼進這裡。</p>
+  <button class="mw-mini-btn" onclick="this.textContent='互動腳本正常運作 ✓'">點我測試 JS</button>
+</div></div>
+
+          <div class="py-2 space-y-3">
+            <h2 class="font-serif-tc text-lg sm:text-xl font-bold border-b border-[var(--hairline)] pb-1.5 text-[var(--ink)]">精選代表專案與國際領導紀實</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 responsive-grid-3 gap-3.5">
+          <div class="border border-[var(--hairline)] rounded-xl p-4 bg-[#FAF9F6] flex flex-col justify-between space-y-2.5">
+            <div class="space-y-1.5">
+              
+              <div class="text-[11px] font-mono-code text-[var(--accent)] font-semibold">畢業專題競賽第二名</div>
+              <h4 class="font-serif-tc text-base font-bold text-[var(--ink)]">凱比機器人動態評量英語教學</h4>
+              <p class="text-xs text-[var(--ink-muted)] leading-relaxed">擔任組長帶領團隊學習程式設計並赴國小實地教學統計分析，獲大專生研究計畫補助與 2024 自主學習節研討會發表。</p>
+            </div>
+            
+          </div>
+        
+          <div class="border border-[var(--hairline)] rounded-xl p-4 bg-[#FAF9F6] flex flex-col justify-between space-y-2.5">
+            <div class="space-y-1.5">
+              
+              <div class="text-[11px] font-mono-code text-[var(--accent)] font-semibold">2024 僑委會海外搭僑計畫</div>
+              <h4 class="font-serif-tc text-base font-bold text-[var(--ink)]">澳洲布里斯本見習與探索營隊輔</h4>
+              <p class="text-xs text-[var(--ink-muted)] leading-relaxed">赴布里斯本進行八天七夜僑務見習，回國手繪大合照卡片致贈僑務委員，並擔任探索營隊輔獲委員長頒發感謝狀。</p>
+            </div>
+            
+          </div>
+        
+          <div class="border border-[var(--hairline)] rounded-xl p-4 bg-[#FAF9F6] flex flex-col justify-between space-y-2.5">
+            <div class="space-y-1.5">
+              
+              <div class="text-[11px] font-mono-code text-[var(--accent)] font-semibold">大型國際會議與展會服務</div>
+              <h4 class="font-serif-tc text-base font-bold text-[var(--ink)]">兩屆 ETA ROC 國際研討會總召</h4>
+              <p class="text-xs text-[var(--ink-muted)] leading-relaxed">連續兩年帶領學生團隊服務國際英語教師研討會並完成傳承；另任 Computex TADA、台北電玩展 B2B 與 Semicon 講師助理。</p>
+            </div>
+            <div class="pt-1"><a href="https://www.hl.gov.tw/News_Content.aspx?n=32725&amp;s=233687" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-[var(--accent)] hover:underline">花蓮英語培力新聞稿 ↗</a></div>
+          </div>
+        </div>
+          </div>
+        
+<div class="py-2 flex flex-wrap gap-2.5 justify-center"><a href="https://www.hl.gov.tw/News_Content.aspx?n=32725&amp;s=233687" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg text-xs font-semibold transition inline-flex items-center gap-1.5 bg-[var(--accent)] text-white hover:opacity-90">花蓮英語培力計畫新聞稿 ↗</a><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg text-xs font-semibold transition inline-flex items-center gap-1.5 bg-white border border-[var(--ink)] text-[var(--ink)] hover:bg-[#FAF9F6]">YouTube 頻道 @Prof. Maxwell (58部作品)</a></div>
+<div class="custom-html-sandbox py-1" data-custom-id="htm_mxio35e1_y1yz"><div class="max-widget-hualien-ipod" id="mwHualienIpod">
   <style>
     .max-widget-hualien-ipod {
       --bg-paper: #FAF8F5;
@@ -603,3 +1299,9 @@
     })();
   </script>
 </div>
+</div>
+  </main>
+  <!-- 內嵌積木藍圖供日後重新匯入建構器編輯 -->
+  <script type="application/json" id="studio-blueprint-data">{"accentColor":"#C85A32","blocks":[{"id":"blk_header_1","type":"header","name":"鍾靈允","subtitle":"Ling-Yeun Chung (Max) · 國立臺北商業大學 應用外語系","summary":"多益 985 分｜AI 協作系統與流程自動化｜多媒體影音製作","tags":"TOEIC 985, Google Apps Script, Make.com, 雙語Podcast","contact":"Taipei, Taiwan · 雙語溝通 / 系統開發 / 影音製作","avatar":"data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' fill='%23F3F1EC'/%3E%3Crect x='35' y='145' width='170' height='110' rx='55' fill='%231A1A1A'/%3E%3Cpath d='M92 145 L120 198 L148 145' fill='%23FFFFFF'/%3E%3Crect x='76' y='44' width='88' height='104' rx='44' fill='%23F3D2B3'/%3E%3Cpath d='M70 82 C70 32 170 32 170 82 C164 60 142 54 120 60 C98 54 76 60 70 82 Z' fill='%232B2623'/%3E%3Crect x='84' y='82' width='28' height='20' rx='5' fill='none' stroke='%231A1A1A' stroke-width='3'/%3E%3Crect x='128' y='82' width='28' height='20' rx='5' fill='none' stroke='%231A1A1A' stroke-width='3'/%3E%3Cline x1='112' y1='91' x2='128' y2='91' stroke='%231A1A1A' stroke-width='3'/%3E%3Ccircle cx='98' cy='92' r='3' fill='%231A1A1A'/%3E%3Ccircle cx='142' cy='92' r='3' fill='%231A1A1A'/%3E%3Cpath d='M106 122 Q120 132 134 122' fill='none' stroke='%231A1A1A' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"},{"id":"blk_div_1","type":"divider","style":"double","spacing":8},{"id":"blk_split_1","type":"split","ratio":"35-65","leftTitle":"核心專長","leftHtml":"<ul>\n            <li><strong>多益測驗 L&amp;R 985 分</strong></li>\n            <li><strong>台師大 EMI TA 能力認證 (英語授課)</strong></li>\n            <li><strong>電腦軟體應用丙級</strong></li>\n            <li><strong>會計人工記帳丙級</strong></li>\n            <li><strong>人身保險 &amp; 投資型保險業務員資格</strong></li>\n            <li><strong>技術協作：</strong>Google Apps Script、Make、WordPress、Python AI 爬蟲</li>\n            <li><strong>多媒體製作：</strong>Podcast 實務經驗、長短影片、音樂製作</li>\n          </ul>","rightTitle":"職場與專案經歷","rightHtml":"<ul>\n            <li><strong>標準語文有限公司｜網頁設計 / 翻譯 / 剪輯（2024–25實習，25年8月起正職至今）</strong><br>- 協助設計與維護公司雙語官網<br>- 架設測驗成績查詢系統<br>- 24-26年參與花蓮英語培力計畫，助教 / 影音後製<br>- 24-26年參與國防大學暑期夏令營，英文教師<br>- 台中文化資產處雙語導覽課程<br>- 中山科學研究院派駐專案</li>\n            <li><strong>跨領域雙語教學與保密專案支援（2024–2026）</strong><br>三次參與花蓮英語培力計畫實地助教、三次擔任國防大學暑期英語夏令營教師、臺中文化資產雙語導覽督課，並具備中山科學研究院駐地專案支援資歷。</li>\n            <li><strong>台灣生物產業發展協會｜註冊組專員（2025/3月–8月）</strong><br>統籌逾 1,000 筆註冊資料與網站布置；於南港展覽館 Bio Asia 2025 現場提供雙語貴賓支援；以 AI 撰寫 Python 爬蟲自動整併商工公開名錄，將 3 天人工蒐集縮短至 1 天校對。</li>\n          </ul>"},{"id":"blk_content_intro","type":"content","title":"成績查詢系統 Demo","html":"<p>我曾製作 Line 官方帳號自動成績查詢系統，學員做完測驗，成績存入雲端後，隨時隨地可透過 Line 自動查詢成績，您可操作下方的模擬體驗。</p>"},{"id":"blk_custom_lineflow","type":"customHtml","label":"LINE 成績查詢與五力分析自動化模擬","code":"<div class=\"max-widget-lineflow\" id=\"mwLineFlowWidget\">\n  <style>\n    .max-widget-lineflow {\n      --bg-paper: #FAF8F5;\n      --bg-card: #FFFFFF;\n      --bg-subtle: #F3EFEA;\n      --ink-main: #1E1D1B;\n      --ink-muted: #5C5852;\n      --accent-terra: #C85A32;\n      --accent-sage: #2E5A44;\n      --line-green: #06C755;\n      --line-green-dark: #256B45;\n      --line-chat-bg: #DCE8DF;\n      --line-bubble-user: #8CE69E;\n      --border-hairline: #E5E0D8;\n      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;\n      color: var(--ink-main);\n      background: var(--bg-paper);\n      border: 1px solid var(--border-hairline);\n      border-radius: 10px;\n      padding: 14px 16px;\n      width: 100%;\n      max-width: 100%;\n      overflow-x: hidden;\n      box-sizing: border-box;\n      line-height: 1.45;\n      text-align: left;\n    }\n    .max-widget-lineflow *, .max-widget-lineflow *::before, .max-widget-lineflow *::after { box-sizing: border-box; }\n    .max-widget-lineflow .mw-pipeline-box {\n      background: var(--bg-subtle);\n      border: 1px solid var(--border-hairline);\n      border-radius: 8px;\n      padding: 10px 12px 12px;\n      margin-bottom: 12px;\n      width: 100%;\n    }\n    .max-widget-lineflow .mw-section-label {\n      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;\n      font-size: 10px;\n      color: var(--ink-muted);\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 6px;\n      margin-bottom: 14px;\n    }\n    .max-widget-lineflow .mw-step-badge {\n      background: var(--bg-card);\n      border: 1px solid var(--border-hairline);\n      padding: 1px 8px;\n      border-radius: 6px;\n      color: var(--accent-sage);\n      font-weight: 600;\n    }\n    .max-widget-lineflow .mw-orbit-stage {\n      position: relative;\n      display: grid;\n      grid-template-columns: repeat(5, minmax(0, 1fr));\n      gap: 6px;\n      align-items: start;\n      padding: 6px 6px 22px;\n    }\n    .max-widget-lineflow .mw-signal-track {\n      position: absolute;\n      top: 33px;\n      left: 10%;\n      right: 10%;\n      height: 2px;\n      background: repeating-linear-gradient(to right, #CFC8BC 0, #CFC8BC 5px, transparent 5px, transparent 9px);\n      z-index: 1;\n      pointer-events: none;\n    }\n    .max-widget-lineflow .mw-signal-pulse {\n      position: absolute;\n      top: -4px;\n      left: 0%;\n      width: 10px;\n      height: 10px;\n      border-radius: 50%;\n      background: var(--accent-terra);\n      box-shadow: 0 0 0 4px rgba(200, 90, 50, 0.22);\n      opacity: 0;\n      transition: left 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease;\n    }\n    .max-widget-lineflow .mw-signal-pulse.is-visible { opacity: 1; }\n    .max-widget-lineflow .mw-return-loop {\n      position: absolute;\n      left: 10%;\n      right: 10%;\n      bottom: 4px;\n      height: 14px;\n      border-left: 1.5px dashed #A3B8AA;\n      border-right: 1.5px dashed #A3B8AA;\n      border-bottom: 1.5px dashed #A3B8AA;\n      border-bottom-left-radius: 8px;\n      border-bottom-right-radius: 8px;\n      pointer-events: none;\n      z-index: 1;\n      transition: border-color 0.3s ease;\n    }\n    .max-widget-lineflow .mw-return-loop::before {\n      content: '▲';\n      position: absolute;\n      top: -7px;\n      left: -5.5px;\n      font-size: 9px;\n      line-height: 1;\n      color: #8CA695;\n    }\n    .max-widget-lineflow .mw-return-loop-tag {\n      position: absolute;\n      bottom: -8px;\n      left: 50%;\n      transform: translateX(-50%);\n      background: var(--bg-subtle);\n      padding: 0 6px;\n      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;\n      font-size: 9.5px;\n      color: var(--ink-muted);\n      white-space: nowrap;\n    }\n    .max-widget-lineflow .mw-return-loop.is-returning { border-color: var(--line-green); border-style: solid; }\n    .max-widget-lineflow .mw-return-loop.is-returning::before { color: var(--line-green); }\n    .max-widget-lineflow .mw-return-loop.is-returning .mw-return-loop-tag { color: var(--line-green-dark); font-weight: 700; }\n    .max-widget-lineflow .mw-node-col {\n      position: relative;\n      z-index: 2;\n      min-width: 0;\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      text-align: center;\n    }\n    .max-widget-lineflow .mw-circle-node {\n      width: 54px;\n      height: 54px;\n      aspect-ratio: 1 / 1;\n      border-radius: 50%;\n      background: var(--bg-card);\n      border: 1.5px solid #D8D1C5;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      position: relative;\n      flex-shrink: 0;\n      transition: all 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);\n      box-shadow: 0 2px 6px rgba(30, 29, 27, 0.05);\n    }\n    .max-widget-lineflow .mw-circle-node img,\n    .max-widget-lineflow .mw-circle-node svg { width: 27px; height: 27px; object-fit: contain; display: block; }\n    .max-widget-lineflow .mw-circle-node.is-active {\n      border-color: var(--accent-terra);\n      transform: scale(1.08);\n      box-shadow: 0 0 0 4px rgba(200, 90, 50, 0.16);\n    }\n    .max-widget-lineflow .mw-circle-node.is-done {\n      border-color: var(--line-green-dark);\n      box-shadow: 0 0 0 3px rgba(6, 199, 85, 0.16);\n    }\n    .max-widget-lineflow .mw-circle-node.is-ignored {\n      border-color: #A8A29A;\n      background: #ECE8E1;\n      animation: mwShake 0.36s ease;\n    }\n    @keyframes mwShake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }\n    .max-widget-lineflow .mw-node-label { margin-top: 6px; font-size: 11px; font-weight: 700; color: var(--ink-main); line-height: 1.25; }\n    .max-widget-lineflow .mw-node-sub { font-size: 10px; color: var(--ink-muted); line-height: 1.2; margin-top: 1px; }\n    .max-widget-lineflow .mw-float-tag {\n      position: absolute;\n      top: -15px;\n      left: 50%;\n      transform: translateX(-50%) translateY(6px);\n      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;\n      font-size: 9.5px;\n      font-weight: 700;\n      padding: 2px 6px;\n      border-radius: 999px;\n      pointer-events: none;\n      opacity: 0;\n      transition: all 0.28s ease;\n      z-index: 5;\n      white-space: nowrap;\n      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);\n    }\n    .max-widget-lineflow .mw-float-tag.show { opacity: 1; transform: translateX(-50%) translateY(0); }\n    .max-widget-lineflow .mw-float-tag.is-gray { background: #E2DDD5; color: #5C5852; border: 1px solid #C8C1B6; }\n    .max-widget-lineflow .mw-float-tag.is-terra { background: var(--accent-terra); color: #FFFFFF; }\n    .max-widget-lineflow .mw-float-tag.is-green { background: var(--line-green-dark); color: #FFFFFF; }\n    .max-widget-lineflow .mw-chat-shell {\n      background: var(--bg-card);\n      border: 1px solid #C6D8CC;\n      border-radius: 8px;\n      overflow: hidden;\n      display: flex;\n      flex-direction: column;\n      width: 100%;\n    }\n    .max-widget-lineflow .mw-chat-topbar {\n      background: var(--line-green-dark);\n      color: #FFFFFF;\n      padding: 7px 12px;\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 8px;\n    }\n    .max-widget-lineflow .mw-bot-identity { display: flex; align-items: center; justify-content: space-between; gap: 7px; width: 100%; }\n    .max-widget-lineflow .mw-bot-left { display: flex; align-items: center; gap: 7px; }\n    .max-widget-lineflow .mw-line-shield {\n      width: 18px;\n      height: 18px;\n      border-radius: 5px;\n      background: var(--line-green);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      flex-shrink: 0;\n    }\n    .max-widget-lineflow .mw-bot-name { font-size: 13px; font-weight: 700; color: #FFFFFF; }\n    .max-widget-lineflow .mw-bot-tag {\n      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;\n      font-size: 9.5px;\n      color: #E8F8EE;\n      background: rgba(255, 255, 255, 0.16);\n      border: 1px solid rgba(255, 255, 255, 0.24);\n      border-radius: 4px;\n      padding: 2px 6px;\n    }\n    .max-widget-lineflow .mw-chat-stream {\n      padding: 10px 12px;\n      height: 195px;\n      overflow-y: auto;\n      display: flex;\n      flex-direction: column;\n      gap: 8px;\n      background: var(--line-chat-bg);\n    }\n    .max-widget-lineflow .mw-msg-row { display: flex; flex-direction: column; max-width: 88%; }\n    .max-widget-lineflow .mw-msg-row.is-user { align-self: flex-end; align-items: flex-end; }\n    .max-widget-lineflow .mw-msg-row.is-bot { align-self: flex-start; align-items: flex-start; }\n    .max-widget-lineflow .mw-msg-sender { font-family: 'JetBrains Mono', 'Noto Sans TC', monospace; font-size: 9.5px; color: #3D5446; margin-bottom: 2px; }\n    .max-widget-lineflow .mw-bubble {\n      padding: 7px 11px;\n      border-radius: 12px;\n      font-size: 12.5px;\n      line-height: 1.4;\n      word-break: break-word;\n      box-shadow: 0 1px 2px rgba(30, 29, 27, 0.06);\n    }\n    .max-widget-lineflow .mw-msg-row.is-user .mw-bubble { background: var(--line-bubble-user); color: #14291C; font-weight: 500; border-bottom-right-radius: 3px; }\n    .max-widget-lineflow .mw-msg-row.is-bot .mw-bubble { background: #FFFFFF; color: var(--ink-main); border-bottom-left-radius: 3px; }\n    .max-widget-lineflow .mw-report-card { margin-top: 5px; background: #FFFFFF; border: 1px solid #C6D8CC; border-radius: 8px; padding: 8px 10px; width: 100%; }\n    .max-widget-lineflow .mw-report-head {\n      font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif;\n      font-size: 13.5px;\n      font-weight: 700;\n      color: var(--line-green-dark);\n      border-bottom: 1px solid var(--border-hairline);\n      padding-bottom: 4px;\n      margin-bottom: 5px;\n    }\n    .max-widget-lineflow .mw-report-flex { display: flex; align-items: center; gap: 10px; }\n    .max-widget-lineflow .mw-radar-wrap { width: 130px; flex-shrink: 0; background: var(--bg-paper); border: 1px solid var(--border-hairline); border-radius: 6px; padding: 3px; }\n    .max-widget-lineflow .mw-radar-wrap svg { width: 100%; height: auto; display: block; }\n    .max-widget-lineflow .mw-report-meta { font-size: 11px; color: var(--ink-muted); line-height: 1.45; }\n    .max-widget-lineflow .mw-report-score-pill { display: inline-block; background: #E8F8EE; color: var(--line-green-dark); font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-bottom: 4px; }\n    .max-widget-lineflow .mw-hint-bar { background: #EEF5F0; border-top: 1px solid #D3E3D8; padding: 4px 12px; font-size: 11px; color: #365241; }\n    .max-widget-lineflow .mw-hint-bar strong { color: var(--line-green-dark); font-weight: 700; }\n    .max-widget-lineflow .mw-input-area { display: flex; gap: 6px; padding: 7px 10px; background: #FFFFFF; border-top: 1px solid #D3E3D8; width: 100%; }\n    .max-widget-lineflow .mw-input {\n      flex: 1 1 auto;\n      min-width: 0;\n      font-size: 13px;\n      color: var(--ink-main);\n      background: #F6FAF7;\n      border: 1px solid #C6D8CC;\n      border-radius: 18px;\n      padding: 6px 12px;\n      outline: none;\n    }\n    .max-widget-lineflow .mw-send-btn {\n      flex: 0 0 auto;\n      font-size: 12.5px;\n      font-weight: 700;\n      color: #FFFFFF;\n      background: var(--line-green);\n      border: none;\n      border-radius: 18px;\n      padding: 6px 14px;\n      cursor: pointer;\n    }\n    .max-widget-lineflow .mw-send-btn:disabled { opacity: 0.45; cursor: not-allowed; }\n    @media (max-width: 639px) {\n      .max-widget-lineflow { padding: 10px; }\n      .max-widget-lineflow .mw-orbit-stage { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 18px; column-gap: 4px; padding: 8px 2px 6px; }\n      .max-widget-lineflow .mw-signal-track { display: none; }\n      .max-widget-lineflow .mw-col-1 { grid-column: 1; grid-row: 1; }\n      .max-widget-lineflow .mw-col-2 { grid-column: 2; grid-row: 1; }\n      .max-widget-lineflow .mw-col-3 { grid-column: 3; grid-row: 1; }\n      .max-widget-lineflow .mw-col-4 { grid-column: 3; grid-row: 2; }\n      .max-widget-lineflow .mw-col-5 { grid-column: 2; grid-row: 2; }\n      .max-widget-lineflow .mw-return-loop {\n        left: 16%; right: auto; top: 66px; bottom: 42px; width: 24%; height: auto;\n        border-right: none; border-top: none; border-left: 1.5px dashed #A3B8AA; border-bottom: 1.5px dashed #A3B8AA;\n        border-bottom-left-radius: 10px; border-bottom-right-radius: 0;\n      }\n      .max-widget-lineflow .mw-return-loop::before { top: -6px; left: -5.5px; }\n      .max-widget-lineflow .mw-return-loop-tag { bottom: -9px; left: 4px; transform: none; font-size: 9px; padding: 0 4px; }\n      .max-widget-lineflow .mw-circle-node { width: 46px; height: 46px; }\n      .max-widget-lineflow .mw-circle-node svg { width: 23px; height: 23px; }\n      .max-widget-lineflow .mw-bot-identity { flex-direction: column; align-items: flex-start; gap: 4px; }\n      .max-widget-lineflow .mw-report-flex { flex-direction: column; align-items: flex-start; }\n    }\n  </style>\n\n  <div class=\"mw-pipeline-box\">\n    <div class=\"mw-section-label\">\n      <span>SIGNAL PIPELINE / 訊號迴路</span>\n      <span class=\"mw-step-badge\" data-role=\"stage-badge\">步驟 1/2：等待指令</span>\n    </div>\n    <div class=\"mw-orbit-stage\">\n      <div class=\"mw-signal-track\"><div class=\"mw-signal-pulse\" data-role=\"signal-pulse\"></div></div>\n      <div class=\"mw-return-loop\" data-role=\"return-loop\"><span class=\"mw-return-loop-tag\" data-role=\"return-tag\">回傳 LINE 推播</span></div>\n      <div class=\"mw-node-col mw-col-1\"><span class=\"mw-float-tag\" data-tag=\"line-in\"></span><div class=\"mw-circle-node\" data-node=\"line-in\"></div><div class=\"mw-node-label\">官方 LINE</div><div class=\"mw-node-sub\">檢測「查詢成績」</div></div>\n      <div class=\"mw-node-col mw-col-2\"><span class=\"mw-float-tag\" data-tag=\"make-check\"></span><div class=\"mw-circle-node\" data-node=\"make-check\"></div><div class=\"mw-node-label\">Make.com</div><div class=\"mw-node-sub\">收姓名判有無成績</div></div>\n      <div class=\"mw-node-col mw-col-3\"><span class=\"mw-float-tag\" data-tag=\"gsheet\"></span><div class=\"mw-circle-node\" data-node=\"gsheet\"></div><div class=\"mw-node-label\">Google 試算表</div><div class=\"mw-node-sub\">成績資料庫</div></div>\n      <div class=\"mw-node-col mw-col-4\"><span class=\"mw-float-tag\" data-tag=\"quickchart\"></span><div class=\"mw-circle-node\" data-node=\"quickchart\"></div><div class=\"mw-node-label\">QuickChart</div><div class=\"mw-node-sub\">產生五力分析圖</div></div>\n      <div class=\"mw-node-col mw-col-5\"><span class=\"mw-float-tag\" data-tag=\"make-format\"></span><div class=\"mw-circle-node\" data-node=\"make-format\"></div><div class=\"mw-node-label\">Make.com</div><div class=\"mw-node-sub\">加工回傳訊息</div></div>\n    </div>\n  </div>\n\n  <div class=\"mw-chat-shell\">\n    <div class=\"mw-chat-topbar\">\n      <div class=\"mw-bot-identity\">\n        <div class=\"mw-bot-left\"><span class=\"mw-line-shield\" data-role=\"header-logo\"></span><span class=\"mw-bot-name\">成績查詢小幫手</span></div>\n        <span class=\"mw-bot-tag\">僅供體驗模擬 · 輸入文字將會蒐集至後台紀錄</span>\n      </div>\n    </div>\n    <div class=\"mw-chat-stream\" data-role=\"chat-stream\"></div>\n    <div class=\"mw-hint-bar\" data-role=\"hint-bar\"><span>提示：已預填 <strong>「查詢成績」</strong>，直接按傳送</span></div>\n    <form class=\"mw-input-area\" data-role=\"chat-form\">\n      <input type=\"text\" class=\"mw-input\" data-role=\"chat-input\" value=\"查詢成績\" placeholder=\"請輸入指令...\" autocomplete=\"off\" />\n      <button type=\"submit\" class=\"mw-send-btn\" data-role=\"send-btn\">傳送</button>\n    </form>\n  </div>\n\n  <script>\n    (function () {\n      var root = document.getElementById('mwLineFlowWidget');\n      if (!root) return;\n      var DEMO_CONFIG = {\n        triggerKeyword: '查詢成績',\n        askNameReply: '您好，已收到查詢成績請求，請輸入姓名!(輸入文字)',\n        namePlaceholder: '請輸入任意姓名...',\n        radarLabels: ['聽力', '口語', '閱讀', '字彙', '跨文化'],\n        radarScores: [88, 82, 91, 79, 94],\n        teacherComment: '口語與跨文化反應敏銳，建議持續透過雙語跟讀強化高階字彙。',\n        logging: {\n          enabled: true,\n          webhookUrl: 'https://script.google.com/macros/s/AKfycbzbNZ9FyZFKWqI2WDdCkRziA7_u6GCNi3tuGF1FUycKBueWemglJwamQd1lnKgsGbc/exec',\n          token: 'max_lineflow_2026',\n          storageKey: 'mw_lineflow_input_logs',\n          cooldownMs: 2000,\n          maxPerSession: 8\n        }\n      };\n      var sessionId = 'sess_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);\n      var collectedLogs = [];\n      var lastLogTime = 0;\n\n      function recordLog(stage, inputText) {\n        if (!DEMO_CONFIG.logging.enabled) return;\n        var now = Date.now();\n        if (now - lastLogTime < DEMO_CONFIG.logging.cooldownMs) return;\n        if (collectedLogs.length >= DEMO_CONFIG.logging.maxPerSession) return;\n        lastLogTime = now;\n        var payload = {\n          token: DEMO_CONFIG.logging.token,\n          sessionId: sessionId,\n          timestamp: new Date().toISOString(),\n          stage: stage,\n          inputText: String(inputText || '').slice(0, 40),\n          userAgent: navigator.userAgent\n        };\n        collectedLogs.push(payload);\n        if (DEMO_CONFIG.logging.webhookUrl) {\n          try {\n            fetch(DEMO_CONFIG.logging.webhookUrl, {\n              method: 'POST',\n              mode: 'no-cors',\n              headers: { 'Content-Type': 'text/plain;charset=utf-8' },\n              body: JSON.stringify(payload)\n            }).catch(function () {});\n          } catch (e) {}\n        }\n      }\n\n      var LOGOS = {\n        line: '<svg viewBox=\"0 0 36 36\"><rect width=\"36\" height=\"36\" rx=\"8\" fill=\"#06C755\"/><path d=\"M29 16.6c0-4.9-4.9-8.9-11-8.9S7 11.7 7 16.6c0 4.4 3.9 8.1 9.2 8.8.4.1.8.3.9.7.1.3.1.8 0 1.2l-.2 1c-.1.3-.3 1.2 1.1.7 1.4-.5 7.4-4.4 10.1-7.5 1.9-2 2.9-4 2.9-5.1z\" fill=\"#FFF\"/><text x=\"18\" y=\"19.3\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"900\" font-size=\"6.8\" fill=\"#06C755\">LINE</text></svg>',\n        make: '<svg viewBox=\"0 0 36 36\"><rect width=\"36\" height=\"36\" rx=\"8\" fill=\"#6D00CC\"/><rect x=\"8.5\" y=\"11\" width=\"4.2\" height=\"14\" rx=\"1.2\" transform=\"rotate(-12 10.6 18)\" fill=\"#FF4F8B\"/><rect x=\"15.8\" y=\"10\" width=\"4.2\" height=\"16\" rx=\"1.2\" fill=\"#B538FF\"/><rect x=\"23\" y=\"11\" width=\"4.2\" height=\"14\" rx=\"1.2\" fill=\"#FFFFFF\"/></svg>',\n        gsheet: '<svg viewBox=\"0 0 36 36\"><rect width=\"36\" height=\"36\" rx=\"8\" fill=\"#0F9D58\"/><rect x=\"10\" y=\"9\" width=\"16\" height=\"18\" rx=\"2\" fill=\"#FFF\"/><line x1=\"13\" y1=\"15\" x2=\"23\" y2=\"15\" stroke=\"#0F9D58\" stroke-width=\"1.8\"/><line x1=\"13\" y1=\"19\" x2=\"23\" y2=\"19\" stroke=\"#0F9D58\" stroke-width=\"1.8\"/><line x1=\"13\" y1=\"23\" x2=\"23\" y2=\"23\" stroke=\"#0F9D58\" stroke-width=\"1.8\"/><line x1=\"17.5\" y1=\"13\" x2=\"17.5\" y2=\"24\" stroke=\"#0F9D58\" stroke-width=\"1.8\"/></svg>',\n        quickchart: '<svg viewBox=\"0 0 36 36\"><rect width=\"36\" height=\"36\" rx=\"8\" fill=\"#2563EB\"/><polygon points=\"18,8 27,14.5 23.5,25.5 12.5,25.5 9,14.5\" fill=\"none\" stroke=\"#93C5FD\" stroke-width=\"1.6\"/><polygon points=\"18,11 24.5,15.5 21.5,23.5 14,22.5 11.5,15\" fill=\"rgba(255,255,255,0.85)\"/></svg>'\n      };\n\n      var map = { 'line-in': 'line', 'make-check': 'make', 'gsheet': 'gsheet', 'quickchart': 'quickchart', 'make-format': 'make' };\n      Object.keys(map).forEach(function (k) {\n        var el = root.querySelector('[data-node=\"' + k + '\"]');\n        if (el) el.innerHTML = LOGOS[map[k]];\n      });\n      var hLogo = root.querySelector('[data-role=\"header-logo\"]');\n      if (hLogo) hLogo.innerHTML = '<svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\"><path d=\"M20 11.2c0-3.6-3.6-6.5-8-6.5s-8 2.9-8 6.5c0 3.2 2.8 5.9 6.7 6.4.3.1.6.2.7.5.1.2 0 .6 0 .9l-.2.7c-.1.2-.2.9.8.5 1-.4 5.4-3.2 7.4-5.5 1.4-1.5 2.1-2.9 2.1-3.5z\" fill=\"#FFF\"/></svg>';\n\n      var state = 'WAIT_TRIGGER';\n      var timers = [];\n      var chatStream = root.querySelector('[data-role=\"chat-stream\"]');\n      var chatForm = root.querySelector('[data-role=\"chat-form\"]');\n      var chatInput = root.querySelector('[data-role=\"chat-input\"]');\n      var sendBtn = root.querySelector('[data-role=\"send-btn\"]');\n      var hintBar = root.querySelector('[data-role=\"hint-bar\"]');\n      var stageBadge = root.querySelector('[data-role=\"stage-badge\"]');\n      var signalPulse = root.querySelector('[data-role=\"signal-pulse\"]');\n      var returnLoop = root.querySelector('[data-role=\"return-loop\"]');\n      var returnTag = root.querySelector('[data-role=\"return-tag\"]');\n\n      function clearTimers() { timers.forEach(clearTimeout); timers = []; }\n      function moveSignal(pct) { if (signalPulse) { signalPulse.classList.add('is-visible'); signalPulse.style.left = pct + '%'; } }\n      function resetNodes() {\n        root.querySelectorAll('.mw-circle-node').forEach(function (el) { el.classList.remove('is-active', 'is-done', 'is-ignored'); });\n        root.querySelectorAll('.mw-float-tag').forEach(function (t) { t.className = 'mw-float-tag'; t.textContent = ''; });\n        if (signalPulse) { signalPulse.classList.remove('is-visible'); signalPulse.style.left = '0%'; }\n        if (returnLoop) returnLoop.classList.remove('is-returning');\n        if (returnTag) returnTag.textContent = '回傳 LINE 推播';\n      }\n      function setNode(key, cls, txt, tone) {\n        var n = root.querySelector('[data-node=\"' + key + '\"]');\n        var t = root.querySelector('[data-tag=\"' + key + '\"]');\n        if (n) { n.classList.remove('is-active', 'is-done', 'is-ignored'); if (cls) n.classList.add(cls); }\n        if (t && txt) { t.textContent = txt; t.className = 'mw-float-tag show ' + (tone || 'is-terra'); }\n      }\n      function addMsg(sender, text, extra) {\n        var row = document.createElement('div');\n        row.className = 'mw-msg-row ' + (sender === 'user' ? 'is-user' : 'is-bot');\n        var lbl = document.createElement('div');\n        lbl.className = 'mw-msg-sender';\n        lbl.textContent = sender === 'user' ? '學員 / 訪客' : 'LINE 官方帳號';\n        var bub = document.createElement('div');\n        bub.className = 'mw-bubble';\n        bub.textContent = text;\n        row.appendChild(lbl);\n        row.appendChild(bub);\n        if (extra) {\n          var w = document.createElement('div');\n          w.style.width = '100%';\n          w.innerHTML = extra;\n          row.appendChild(w);\n        }\n        chatStream.appendChild(row);\n        chatStream.scrollTop = chatStream.scrollHeight;\n      }\n      function radarSvg(scores, labels) {\n        var cx = 95, cy = 85, maxR = 48, total = 5;\n        var grids = [0.33, 0.66, 1].map(function (lv) {\n          var pts = [];\n          for (var i = 0; i < total; i++) {\n            var a = (Math.PI * 2 * i) / total - Math.PI / 2;\n            pts.push((cx + maxR * lv * Math.cos(a)).toFixed(1) + ',' + (cy + maxR * lv * Math.sin(a)).toFixed(1));\n          }\n          return '<polygon points=\"' + pts.join(' ') + '\" fill=\"none\" stroke=\"#DCE5DE\" stroke-width=\"1\"/>';\n        }).join('');\n        var axes = '', dPts = [], dots = '', txts = '';\n        for (var i = 0; i < total; i++) {\n          var a = (Math.PI * 2 * i) / total - Math.PI / 2;\n          axes += '<line x1=\"' + cx + '\" y1=\"' + cy + '\" x2=\"' + (cx + maxR * Math.cos(a)).toFixed(1) + '\" y2=\"' + (cy + maxR * Math.sin(a)).toFixed(1) + '\" stroke=\"#DCE5DE\" stroke-width=\"1\"/>';\n          var r = maxR * (scores[i] / 100);\n          var px = cx + r * Math.cos(a), py = cy + r * Math.sin(a);\n          dPts.push(px.toFixed(1) + ',' + py.toFixed(1));\n          dots += '<circle cx=\"' + px.toFixed(1) + '\" cy=\"' + py.toFixed(1) + '\" r=\"3\" fill=\"#06C755\"/>';\n          var lx = cx + (maxR + 17) * Math.cos(a), ly = cy + (maxR + 14) * Math.sin(a);\n          var anc = Math.abs(Math.cos(a)) < 0.2 ? 'middle' : (Math.cos(a) > 0 ? 'start' : 'end');\n          txts += '<text x=\"' + lx.toFixed(1) + '\" y=\"' + (ly + 3).toFixed(1) + '\" text-anchor=\"' + anc + '\" font-size=\"8.5\" fill=\"#1E1D1B\">' + labels[i] + scores[i] + '</text>';\n        }\n        return '<svg viewBox=\"0 0 190 170\" xmlns=\"http://www.w3.org/2000/svg\">' + grids + axes + '<polygon points=\"' + dPts.join(' ') + '\" fill=\"rgba(6,199,85,0.24)\" stroke=\"#256B45\" stroke-width=\"1.8\"/>' + dots + txts + '</svg>';\n      }\n      function esc(s) { return s.replace(/[&<>\"']/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[m]; }); }\n      function runSeq(name) {\n        state = 'PROCESSING'; sendBtn.disabled = true; chatInput.disabled = true;\n        stageBadge.textContent = '訊號傳遞中...';\n        moveSignal(25); setNode('make-check', 'is-active', '收到姓名...', 'is-terra');\n        timers.push(setTimeout(function () { setNode('make-check', 'is-done', '有無成績？有 ✓', 'is-green'); moveSignal(50); setNode('gsheet', 'is-active', '撈取分數...', 'is-terra'); }, 600));\n        timers.push(setTimeout(function () { setNode('gsheet', 'is-done', '已取得資料', 'is-green'); moveSignal(75); setNode('quickchart', 'is-active', '繪製五力圖...', 'is-terra'); }, 1200));\n        timers.push(setTimeout(function () { setNode('quickchart', 'is-done', '圖表完成', 'is-green'); moveSignal(98); setNode('make-format', 'is-active', '加工訊息...', 'is-terra'); }, 1800));\n        timers.push(setTimeout(function () {\n          setNode('make-format', 'is-done', '傳回 LINE ↗', 'is-green');\n          if (signalPulse) signalPulse.classList.remove('is-visible');\n          if (returnLoop) returnLoop.classList.add('is-returning');\n          if (returnTag) returnTag.textContent = '訊號直通回 LINE ✓';\n          setNode('line-in', 'is-active', '推播成績中...', 'is-terra');\n        }, 2350));\n        timers.push(setTimeout(function () {\n          setNode('line-in', 'is-done', '已送出成績 ✓', 'is-green');\n          var avg = Math.round(DEMO_CONFIG.radarScores.reduce(function (a, b) { return a + b; }, 0) / 5);\n          var card = '<div class=\"mw-report-card\"><div class=\"mw-report-head\">' + esc(name) + ' 同學｜測驗成績與五力分析</div><div class=\"mw-report-flex\"><div class=\"mw-radar-wrap\">' + radarSvg(DEMO_CONFIG.radarScores, DEMO_CONFIG.radarLabels) + '</div><div class=\"mw-report-meta\"><div class=\"mw-report-score-pill\">綜合平均：' + avg + ' 分</div><br>' + esc(DEMO_CONFIG.teacherComment) + '</div></div></div>';\n          addMsg('bot', '查詢完成！「' + name + '」的本期測驗成績與五力分析圖如下：', card);\n          state = 'DONE'; sendBtn.disabled = false; chatInput.disabled = false;\n          chatInput.value = DEMO_CONFIG.triggerKeyword;\n          stageBadge.textContent = '完成：可再次輸入「查詢成績」重玩';\n          hintBar.innerHTML = '<span>流程結束！已為您預填 <strong>「查詢成績」</strong>，按傳送可再玩一次</span>';\n        }, 2900));\n      }\n\n      clearTimers(); resetNodes(); chatStream.innerHTML = '';\n      addMsg('bot', '歡迎使用成績查詢系統！請在下方輸入並傳送「查詢成績」啟動流程。');\n\n      chatForm.addEventListener('submit', function (e) {\n        e.preventDefault();\n        var txt = chatInput.value.trim();\n        if (!txt || state === 'PROCESSING') return;\n        addMsg('user', txt);\n        if (state === 'DONE') { resetNodes(); state = 'WAIT_TRIGGER'; }\n        if (state === 'WAIT_TRIGGER') {\n          if (txt === DEMO_CONFIG.triggerKeyword) {\n            recordLog('TRIGGER_STEP', txt);\n            moveSignal(2); setNode('line-in', 'is-done', '請求姓名', 'is-green');\n            state = 'WAIT_NAME'; stageBadge.textContent = '步驟 2/2：等待輸入姓名';\n            chatInput.value = ''; chatInput.placeholder = DEMO_CONFIG.namePlaceholder;\n            hintBar.innerHTML = '<span>提示：請在下方輸入<strong>任意姓名</strong>後按傳送</span>';\n            timers.push(setTimeout(function () { addMsg('bot', DEMO_CONFIG.askNameReply); chatInput.focus(); }, 220));\n          } else {\n            recordLog('IGNORED_INPUT', txt);\n            setNode('line-in', 'is-ignored', '毫無反應', 'is-gray');\n            chatInput.value = DEMO_CONFIG.triggerKeyword;\n          }\n          return;\n        }\n        if (state === 'WAIT_NAME') {\n          recordLog('STUDENT_NAME_STEP', txt);\n          runSeq(txt);\n        }\n      });\n    })();\n  <\/script>\n</div>"},{"id":"htm_mximmxa9_cb3p","type":"customHtml","label":"自訂互動 HTML/JS 積木","code":"<div class=\"mw-mini-card\" id=\"mwMiniDemo\">\n  <style>\n    .mw-mini-card { background:#FAF8F5; border:1px solid #E5E0D8; border-radius:10px; padding:16px; font-family:'Noto Sans TC',sans-serif; }\n    .mw-mini-btn { background:#C85A32; color:#fff; border:none; padding:6px 14px; border-radius:6px; cursor:pointer; font-size:12px; font-weight:600; }\n  </style>\n  <div style=\"font-weight:700; margin-bottom:6px;\">局部互動測試積木</div>\n  <p style=\"font-size:12px; color:#5C5852; margin:0 0 10px 0;\">可把在其他視窗寫好的互動 HTML 直接貼進這裡。</p>\n  <button class=\"mw-mini-btn\" onclick=\"this.textContent='互動腳本正常運作 ✓'\">點我測試 JS</button>\n</div>"},{"id":"blk_cards_1","type":"cards","title":"精選代表專案與國際領導紀實","columns":3,"items":[{"tag":"畢業專題競賽第二名","title":"凱比機器人動態評量英語教學","desc":"擔任組長帶領團隊學習程式設計並赴國小實地教學統計分析，獲大專生研究計畫補助與 2024 自主學習節研討會發表。","image":"","linkText":"","linkUrl":""},{"tag":"2024 僑委會海外搭僑計畫","title":"澳洲布里斯本見習與探索營隊輔","desc":"赴布里斯本進行八天七夜僑務見習，回國手繪大合照卡片致贈僑務委員，並擔任探索營隊輔獲委員長頒發感謝狀。","image":"","linkText":"","linkUrl":""},{"tag":"大型國際會議與展會服務","title":"兩屆 ETA ROC 國際研討會總召","desc":"連續兩年帶領學生團隊服務國際英語教師研討會並完成傳承；另任 Computex TADA、台北電玩展 B2B 與 Semicon 講師助理。","image":"","linkText":"花蓮英語培力新聞稿 ↗","linkUrl":"https://www.hl.gov.tw/News_Content.aspx?n=32725&s=233687"}]},{"id":"blk_buttons_1","type":"buttons","align":"center","items":[{"text":"花蓮英語培力計畫新聞稿 ↗","url":"https://www.hl.gov.tw/News_Content.aspx?n=32725&s=233687","variant":"primary"},{"text":"YouTube 頻道 @Prof. Maxwell (58部作品)","url":"https://www.youtube.com","variant":"outline"}]},{"id":"htm_mxio35e1_y1yz","type":"customHtml","label":"自訂互動 HTML/JS 積木","code":"<div class=\"max-widget-hualien-ipod\" id=\"mwHualienIpod\">\n  <style>\n    .max-widget-hualien-ipod {\n      --bg-paper: #FAF8F5;\n      --bg-card: #FFFFFF;\n      --bg-subtle: #F3EFEA;\n      --ink-main: #1E1D1B;\n      --ink-muted: #5C5852;\n      --accent-terra: #C85A32;\n      --accent-sage: #2E5A44;\n      --spotify-green: #1DB954;\n      --border-hairline: #E5E0D8;\n      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;\n      color: var(--ink-main);\n      background: var(--bg-paper);\n      border: 1px solid var(--border-hairline);\n      border-radius: 10px;\n      padding: 20px;\n      width: 100%;\n      max-width: 100%;\n      box-sizing: border-box;\n      text-align: left;\n      line-height: 1.55;\n    }\n\n    .max-widget-hualien-ipod *,\n    .max-widget-hualien-ipod *::before,\n    .max-widget-hualien-ipod *::after {\n      box-sizing: border-box;\n    }\n\n    /* 1. 標題與內文區 */\n    .max-widget-hualien-ipod .mw-hi-header {\n      margin-bottom: 16px;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-eyebrow {\n      font-family: 'JetBrains Mono', monospace;\n      font-size: 11px;\n      letter-spacing: 0.06em;\n      text-transform: uppercase;\n      color: var(--accent-sage);\n      margin-bottom: 5px;\n      display: flex;\n      align-items: center;\n      gap: 8px;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-eyebrow::before {\n      content: \"\";\n      display: inline-block;\n      width: 16px;\n      height: 1.5px;\n      background: var(--accent-terra);\n    }\n\n    .max-widget-hualien-ipod .mw-hi-title {\n      font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif;\n      font-size: 21px;\n      font-weight: 700;\n      color: var(--ink-main);\n      margin: 0 0 6px;\n      line-height: 1.3;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-desc {\n      font-size: 13.5px;\n      color: var(--ink-muted);\n      margin: 0;\n      line-height: 1.6;\n    }\n\n    /* 2. 左影片 : 右直式迷你 iPod */\n    .max-widget-hualien-ipod .mw-hi-split {\n      display: grid;\n      grid-template-columns: minmax(0, 1fr) 232px;\n      gap: 14px;\n      align-items: stretch;\n      width: 100%;\n    }\n\n    /* 左側 YouTube 影片框 */\n    .max-widget-hualien-ipod .mw-hi-video-card {\n      background: var(--bg-card);\n      border: 1px solid var(--border-hairline);\n      border-radius: 10px;\n      overflow: hidden;\n      display: flex;\n      flex-direction: column;\n      min-width: 0;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-video-wrap {\n      position: relative;\n      width: 100%;\n      flex: 1 1 auto;\n      min-height: 315px;\n      background: var(--bg-subtle);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-video-wrap iframe {\n      position: absolute;\n      inset: 0;\n      width: 100%;\n      height: 100%;\n      border: 0;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-placeholder {\n      padding: 16px;\n      text-align: center;\n      color: var(--ink-muted);\n      font-size: 12.5px;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-placeholder-tag {\n      font-family: 'JetBrains Mono', monospace;\n      font-size: 10.5px;\n      color: var(--accent-terra);\n      border: 1px solid rgba(200, 90, 50, 0.35);\n      background: rgba(255, 255, 255, 0.8);\n      padding: 2px 8px;\n      border-radius: 6px;\n      display: inline-block;\n      margin-bottom: 6px;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-video-footer {\n      padding: 8px 12px;\n      background: var(--bg-subtle);\n      border-top: 1px solid var(--border-hairline);\n      font-size: 11.5px;\n      color: var(--ink-muted);\n      display: flex;\n      align-items: center;\n      gap: 6px;\n    }\n\n    .max-widget-hualien-ipod .mw-hi-video-dot {\n      width: 6px;\n      height: 6px;\n      border-radius: 50%;\n      background: var(--accent-terra);\n      flex-shrink: 0;\n    }\n\n    /* 3. 右側：溫暖紙本雜誌風迷你 iPod（純自製清爽 UI，零捲動軸） */\n    .max-widget-hualien-ipod .mw-ipod-body {\n      background: linear-gradient(180deg, #FDFCFA 0%, #F2EDE4 100%);\n      border: 1px solid #DCD5C9;\n      border-radius: 22px;\n      padding: 12px;\n      display: flex;\n      flex-direction: column;\n      justify-content: space-between;\n      gap: 10px;\n      box-shadow:\n        inset 0 1px 0 rgba(255, 255, 255, 0.9),\n        0 4px 12px rgba(30, 29, 27, 0.05);\n      user-select: none;\n    }\n\n    /* LCD 螢幕框 */\n    .max-widget-hualien-ipod .mw-ipod-screen {\n      background: #E8EDE8;\n      border: 1.5px solid #C8CFC8;\n      border-radius: 10px;\n      padding: 8px;\n      box-shadow: inset 0 1px 3px rgba(30, 29, 27, 0.08);\n      display: flex;\n      flex-direction: column;\n      gap: 7px;\n      overflow: hidden;\n    }\n\n    /* 頂部年份文字條（2024）與集數頁碼 */\n    .max-widget-hualien-ipod .mw-ipod-statusbar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1px solid rgba(46, 90, 68, 0.18);\n      padding-bottom: 4px;\n      font-family: 'JetBrains Mono', monospace;\n      font-size: 10.5px;\n      font-weight: 700;\n      color: var(--accent-sage);\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-year-strip {\n      display: inline-flex;\n      align-items: center;\n      gap: 5px;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-dot {\n      width: 6px;\n      height: 6px;\n      border-radius: 50%;\n      background: var(--accent-terra);\n    }\n\n    /* 左右滾動節目視窗 */\n    .max-widget-hualien-ipod .mw-ipod-viewport {\n      width: 100%;\n      overflow: hidden;\n      border-radius: 6px;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-track {\n      display: flex;\n      width: 100%;\n      transition: transform 0.36s cubic-bezier(0.25, 0.85, 0.35, 1);\n      will-change: transform;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-slide {\n      flex: 0 0 100%;\n      width: 100%;\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      text-align: center;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-art {\n      width: 100%;\n      aspect-ratio: 1 / 1;\n      border-radius: 8px;\n      border: 1px solid rgba(30, 29, 27, 0.12);\n      background: var(--bg-card);\n      overflow: hidden;\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      justify-content: center;\n      margin-bottom: 8px;\n      box-shadow: 0 2px 6px rgba(30, 29, 27, 0.08);\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-art img {\n      width: 100%;\n      height: 100%;\n      object-fit: cover;\n      display: block;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-art-fallback {\n      font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif;\n      font-size: 13px;\n      font-weight: 700;\n      color: var(--accent-terra);\n      line-height: 1.25;\n      padding: 6px;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-ep-title {\n      font-size: 11.5px;\n      font-weight: 700;\n      color: var(--ink-main);\n      white-space: nowrap;\n      overflow: hidden;\n      text-overflow: ellipsis;\n      width: 100%;\n      padding: 0 2px;\n    }\n\n    /* 符合 Spotify 品牌歸屬規範的收聽膠囊 */\n    .max-widget-hualien-ipod .mw-ipod-spotify-badge {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 5px;\n      margin-top: 5px;\n      padding: 3px 9px;\n      border-radius: 999px;\n      background: #1E1D1B;\n      color: #FFFFFF;\n      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;\n      font-size: 9.5px;\n      font-weight: 600;\n      text-decoration: none;\n      transition: background 0.2s ease;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-spotify-badge:hover {\n      background: var(--spotify-green);\n      color: #FFFFFF;\n    }\n\n    /* 經典 Click Wheel 圓形轉盤 */\n    .max-widget-hualien-ipod .mw-ipod-wheel-wrap {\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      justify-content: center;\n      padding: 2px 0;\n    }\n\n    .max-widget-hualien-ipod .mw-ipod-wheel {\n      position: relative;\n      width: 122px;\n      height: 122px;\n      border-radius: 50%;\n      background: #FFFFFF;\n      border: 1px solid #DCD5C9;\n      box-shadow:\n        0 2px 6px rgba(30, 29, 27, 0.06),\n        inset 0 1px 2px rgba(255, 255, 255, 0.9);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-label-top {\n      position: absolute;\n      top: 9px;\n      left: 50%;\n      transform: translateX(-50%);\n      font-family: 'JetBrains Mono', monospace;\n      font-size: 8px;\n      font-weight: 700;\n      letter-spacing: 0.08em;\n      color: var(--ink-muted);\n      pointer-events: none;\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-label-bot {\n      position: absolute;\n      bottom: 9px;\n      left: 50%;\n      transform: translateX(-50%);\n      font-family: 'JetBrains Mono', monospace;\n      font-size: 8px;\n      font-weight: 700;\n      letter-spacing: 0.06em;\n      color: var(--accent-sage);\n      pointer-events: none;\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-btn {\n      position: absolute;\n      background: transparent;\n      border: none;\n      color: var(--ink-main);\n      cursor: pointer;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      padding: 6px;\n      border-radius: 50%;\n      transition: color 0.15s ease, transform 0.12s ease;\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-btn:hover {\n      color: var(--accent-terra);\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-prev {\n      left: 6px;\n      top: 50%;\n      transform: translateY(-50%);\n    }\n    .max-widget-hualien-ipod .mw-wheel-prev:active {\n      transform: translateY(-50%) scale(0.9);\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-next {\n      right: 6px;\n      top: 50%;\n      transform: translateY(-50%);\n    }\n    .max-widget-hualien-ipod .mw-wheel-next:active {\n      transform: translateY(-50%) scale(0.9);\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-center {\n      width: 48px;\n      height: 48px;\n      border-radius: 50%;\n      background: linear-gradient(180deg, #F5F1EA 0%, #E7E0D5 100%);\n      border: 1px solid #CFC7B9;\n      color: var(--ink-main);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      cursor: pointer;\n      box-shadow: 0 1px 3px rgba(30, 29, 27, 0.1);\n      transition: all 0.15s ease;\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-center:hover {\n      background: var(--accent-terra);\n      border-color: var(--accent-terra);\n      color: #FFFFFF;\n    }\n\n    .max-widget-hualien-ipod .mw-wheel-center:active {\n      transform: scale(0.94);\n    }\n\n    @media (max-width: 639px) {\n      .max-widget-hualien-ipod {\n        padding: 15px 14px;\n      }\n      .max-widget-hualien-ipod .mw-hi-split {\n        grid-template-columns: 1fr;\n      }\n      .max-widget-hualien-ipod .mw-hi-video-wrap {\n        min-height: 205px;\n        aspect-ratio: 16 / 9;\n      }\n      .max-widget-hualien-ipod .mw-ipod-body {\n        max-width: 260px;\n        width: 100%;\n        margin: 0 auto;\n      }\n    }\n  </style>\n\n  <div class=\"mw-hi-header\">\n    <div class=\"mw-hi-eyebrow\" data-role=\"eyebrow\"></div>\n    <h3 class=\"mw-hi-title\" data-role=\"title\"></h3>\n    <p class=\"mw-hi-desc\" data-role=\"description\"></p>\n  </div>\n\n  <div class=\"mw-hi-split\">\n    <div class=\"mw-hi-video-card\">\n      <div class=\"mw-hi-video-wrap\" data-role=\"video-wrap\"></div>\n      <div class=\"mw-hi-video-footer\">\n        <span class=\"mw-hi-video-dot\"></span>\n        <span data-role=\"video-caption\"></span>\n      </div>\n    </div>\n\n    <div class=\"mw-ipod-body\">\n      <div class=\"mw-ipod-screen\">\n        <div class=\"mw-ipod-statusbar\">\n          <span class=\"mw-ipod-year-strip\">\n            <span class=\"mw-ipod-dot\"></span>\n            <span data-role=\"year-text\">2024</span>\n          </span>\n          <span data-role=\"ep-counter\">1 / 4</span>\n        </div>\n\n        <div class=\"mw-ipod-viewport\">\n          <div class=\"mw-ipod-track\" data-role=\"ipod-track\"></div>\n        </div>\n      </div>\n\n      <div class=\"mw-ipod-wheel-wrap\">\n        <div class=\"mw-ipod-wheel\">\n          <span class=\"mw-wheel-label-top\">SPOTIFY</span>\n\n          <button type=\"button\" class=\"mw-wheel-btn mw-wheel-prev\" data-role=\"btn-prev\" aria-label=\"上一集\">\n            <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6 6h2v12H6zm3.5 6l8.5 6V6z\"/></svg>\n          </button>\n\n          <button type=\"button\" class=\"mw-wheel-center\" data-role=\"btn-play\" aria-label=\"前往 Spotify 收聽此集\">\n            <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><polygon points=\"7 5 19 12 7 19 7 5\"></polygon></svg>\n          </button>\n\n          <button type=\"button\" class=\"mw-wheel-btn mw-wheel-next\" data-role=\"btn-next\" aria-label=\"下一集\">\n            <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z\"/></svg>\n          </button>\n\n          <span class=\"mw-wheel-label-bot\">PODCAST</span>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <script>\n    (function () {\n      var root = document.getElementById('mwHualienIpod');\n      if (!root) return;\n\n      // ========================================================\n      // 【純資料設定區】封面放進 GitHub images/ 資料夾，連結指向官方 Spotify\n      // ========================================================\n      var HUALIEN_IPOD = {\n        eyebrow: 'BILINGUAL EDUCATION & AUDIO ARCHIVE',\n        title: '花蓮英語力培力計畫｜影像紀實與雙語 Podcast',\n        description: '深入花蓮校園與社區推動雙語敘事，帶領學員從生活英語開口、撰寫雙語腳本，到實際進錄音室製作在地廣播節目。',\n        youtubeUrl: 'https://www.youtube.com/watch?v=SpCRwaViwJM',\n        videoCaption: '花蓮英語力專案紀實影片',\n        yearText: '年度雙語podcast',\n        episodes: [\n          {\n            title: '2024｜跟著老師遊花蓮',\n            coverUrl: './images/2024podcast.webp', // 放入你的封面圖路徑，例如 './images/pod-01.webp'\n            spotifyUrl: 'https://open.spotify.com/episode/2ztVXzS2PjRKzv0KoTY5c0'\n          },\n          {\n            title: '2025｜聽見花蓮：聲音裡的英語與旅行',\n            coverUrl: './images/winniepodcast.webp',\n            spotifyUrl: 'https://open.spotify.com/episode/02hhgihyru88QcTEkXM3UQ?si=e5e6d24089b1483e'\n          },\n          {\n            title: '2026｜聽見花蓮：聲音裡的英語與旅行',\n            coverUrl: './images/winniepodcast.webp',\n            spotifyUrl: 'https://open.spotify.com/episode/22j70gnD6D9W78dWn7o2CT?si=552e791b8aa04af3'\n          },\n          {\n            title: '每日一句(後2年中廣放送)',\n            coverUrl: './images/Daily_Hualien.webp',\n            spotifyUrl: 'https://open.spotify.com/episode/47eEB0NE8yazJEcuYQiVo0?si=72aa0a9c5c5d4b47'\n          }\n        ]\n      };\n\n      var currentIndex = 0;\n      var total = HUALIEN_IPOD.episodes.length;\n\n      var trackEl = root.querySelector('[data-role=\"ipod-track\"]');\n      var counterEl = root.querySelector('[data-role=\"ep-counter\"]');\n      var btnPlay = root.querySelector('[data-role=\"btn-play\"]');\n      var btnPrev = root.querySelector('[data-role=\"btn-prev\"]');\n      var btnNext = root.querySelector('[data-role=\"btn-next\"]');\n\n      var spotifyIconSvg = '<svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"#1DB954\"><path d=\"M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z\"/></svg>';\n\n      function escapeHtml(str) {\n        return String(str || '').replace(/[&<>\"']/g, function (m) {\n          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[m];\n        });\n      }\n\n      function parseYoutubeId(url) {\n        if (!url) return '';\n        var match = url.match(/(?:youtu\\.be\\/|youtube\\.com\\/(?:watch\\?v=|embed\\/|shorts\\/))([A-Za-z0-9_-]{11})/);\n        return match ? match[1] : '';\n      }\n\n      function render() {\n        root.querySelector('[data-role=\"eyebrow\"]').textContent = HUALIEN_IPOD.eyebrow;\n        root.querySelector('[data-role=\"title\"]').textContent = HUALIEN_IPOD.title;\n        root.querySelector('[data-role=\"description\"]').textContent = HUALIEN_IPOD.description;\n        root.querySelector('[data-role=\"video-caption\"]').textContent = HUALIEN_IPOD.videoCaption;\n        root.querySelector('[data-role=\"year-text\"]').textContent = HUALIEN_IPOD.yearText;\n\n        var videoWrap = root.querySelector('[data-role=\"video-wrap\"]');\n        var ytId = parseYoutubeId(HUALIEN_IPOD.youtubeUrl);\n        if (ytId) {\n          videoWrap.innerHTML =\n            '<iframe src=\"https://www.youtube.com/embed/' + ytId + '?rel=0\" ' +\n            'title=\"YouTube video player\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen loading=\"lazy\"></iframe>';\n        } else {\n          videoWrap.innerHTML =\n            '<div class=\"mw-hi-placeholder\">' +\n              '<span class=\"mw-hi-placeholder-tag\">YOUTUBE VIDEO</span>' +\n              '<div>請於 HUALIEN_IPOD.youtubeUrl 貼上影片連結</div>' +\n            '</div>';\n        }\n\n        trackEl.innerHTML = '';\n        HUALIEN_IPOD.episodes.forEach(function (ep, idx) {\n          var slide = document.createElement('div');\n          slide.className = 'mw-ipod-slide';\n\n          var artHtml = ep.coverUrl\n            ? '<img src=\"' + escapeHtml(ep.coverUrl) + '\" alt=\"' + escapeHtml(ep.title) + '\" />'\n            : '<div class=\"mw-ipod-art-fallback\">EP 0' + (idx + 1) + '</div>';\n\n          slide.innerHTML =\n            '<div class=\"mw-ipod-art\">' + artHtml + '</div>' +\n            '<div class=\"mw-ipod-ep-title\" title=\"' + escapeHtml(ep.title) + '\">' + escapeHtml(ep.title) + '</div>' +\n            '<a class=\"mw-ipod-spotify-badge\" href=\"' + escapeHtml(ep.spotifyUrl) + '\" target=\"_blank\" rel=\"noopener noreferrer\">' +\n              spotifyIconSvg + '<span>在 Spotify 收聽 ↗</span>' +\n            '</a>';\n\n          trackEl.appendChild(slide);\n        });\n\n        counterEl.textContent = '1 / ' + total;\n      }\n\n      function goToSlide(index) {\n        if (total === 0) return;\n        currentIndex = (index + total) % total;\n        trackEl.style.transform = 'translateX(-' + (currentIndex * 100) + '%)';\n        counterEl.textContent = (currentIndex + 1) + ' / ' + total;\n      }\n\n      btnPlay.addEventListener('click', function () {\n        var ep = HUALIEN_IPOD.episodes[currentIndex];\n        if (ep && ep.spotifyUrl) {\n          window.open(ep.spotifyUrl, '_blank', 'noopener,noreferrer');\n        }\n      });\n\n      btnPrev.addEventListener('click', function () {\n        goToSlide(currentIndex - 1);\n      });\n\n      btnNext.addEventListener('click', function () {\n        goToSlide(currentIndex + 1);\n      });\n\n      render();\n    })();\n  <\/script>\n</div>\n"}]}</script>
+</body>
+</html>
