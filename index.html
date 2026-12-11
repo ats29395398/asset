@@ -1,0 +1,605 @@
+<div class="max-widget-hualien-ipod" id="mwHualienIpod">
+  <style>
+    .max-widget-hualien-ipod {
+      --bg-paper: #FAF8F5;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F3EFEA;
+      --ink-main: #1E1D1B;
+      --ink-muted: #5C5852;
+      --accent-terra: #C85A32;
+      --accent-sage: #2E5A44;
+      --spotify-green: #1DB954;
+      --border-hairline: #E5E0D8;
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-main);
+      background: var(--bg-paper);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 20px;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      text-align: left;
+      line-height: 1.55;
+    }
+
+    .max-widget-hualien-ipod *,
+    .max-widget-hualien-ipod *::before,
+    .max-widget-hualien-ipod *::after {
+      box-sizing: border-box;
+    }
+
+    /* 1. 標題與內文區 */
+    .max-widget-hualien-ipod .mw-hi-header {
+      margin-bottom: 16px;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-sage);
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 16px;
+      height: 1.5px;
+      background: var(--accent-terra);
+    }
+
+    .max-widget-hualien-ipod .mw-hi-title {
+      font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink-main);
+      margin: 0 0 6px;
+      line-height: 1.3;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-desc {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* 2. 左影片 : 右直式迷你 iPod */
+    .max-widget-hualien-ipod .mw-hi-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 232px;
+      gap: 14px;
+      align-items: stretch;
+      width: 100%;
+    }
+
+    /* 左側 YouTube 影片框 */
+    .max-widget-hualien-ipod .mw-hi-video-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-video-wrap {
+      position: relative;
+      width: 100%;
+      flex: 1 1 auto;
+      min-height: 315px;
+      background: var(--bg-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-placeholder {
+      padding: 16px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 12.5px;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-placeholder-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: var(--accent-terra);
+      border: 1px solid rgba(200, 90, 50, 0.35);
+      background: rgba(255, 255, 255, 0.8);
+      padding: 2px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-video-footer {
+      padding: 8px 12px;
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border-hairline);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .max-widget-hualien-ipod .mw-hi-video-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-terra);
+      flex-shrink: 0;
+    }
+
+    /* 3. 右側：溫暖紙本雜誌風迷你 iPod（純自製清爽 UI，零捲動軸） */
+    .max-widget-hualien-ipod .mw-ipod-body {
+      background: linear-gradient(180deg, #FDFCFA 0%, #F2EDE4 100%);
+      border: 1px solid #DCD5C9;
+      border-radius: 22px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        0 4px 12px rgba(30, 29, 27, 0.05);
+      user-select: none;
+    }
+
+    /* LCD 螢幕框 */
+    .max-widget-hualien-ipod .mw-ipod-screen {
+      background: #E8EDE8;
+      border: 1.5px solid #C8CFC8;
+      border-radius: 10px;
+      padding: 8px;
+      box-shadow: inset 0 1px 3px rgba(30, 29, 27, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      overflow: hidden;
+    }
+
+    /* 頂部年份文字條（2024）與集數頁碼 */
+    .max-widget-hualien-ipod .mw-ipod-statusbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(46, 90, 68, 0.18);
+      padding-bottom: 4px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--accent-sage);
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-year-strip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-terra);
+    }
+
+    /* 左右滾動節目視窗 */
+    .max-widget-hualien-ipod .mw-ipod-viewport {
+      width: 100%;
+      overflow: hidden;
+      border-radius: 6px;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-track {
+      display: flex;
+      width: 100%;
+      transition: transform 0.36s cubic-bezier(0.25, 0.85, 0.35, 1);
+      will-change: transform;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-art {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 8px;
+      border: 1px solid rgba(30, 29, 27, 0.12);
+      background: var(--bg-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+      box-shadow: 0 2px 6px rgba(30, 29, 27, 0.08);
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-art-fallback {
+      font-family: 'Newsreader', 'Noto Serif TC', Georgia, serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-terra);
+      line-height: 1.25;
+      padding: 6px;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-ep-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      width: 100%;
+      padding: 0 2px;
+    }
+
+    /* 符合 Spotify 品牌歸屬規範的收聽膠囊 */
+    .max-widget-hualien-ipod .mw-ipod-spotify-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      margin-top: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #1E1D1B;
+      color: #FFFFFF;
+      font-family: 'JetBrains Mono', 'Noto Sans TC', monospace;
+      font-size: 9.5px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-spotify-badge:hover {
+      background: var(--spotify-green);
+      color: #FFFFFF;
+    }
+
+    /* 經典 Click Wheel 圓形轉盤 */
+    .max-widget-hualien-ipod .mw-ipod-wheel-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 0;
+    }
+
+    .max-widget-hualien-ipod .mw-ipod-wheel {
+      position: relative;
+      width: 122px;
+      height: 122px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 1px solid #DCD5C9;
+      box-shadow:
+        0 2px 6px rgba(30, 29, 27, 0.06),
+        inset 0 1px 2px rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-label-top {
+      position: absolute;
+      top: 9px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-label-bot {
+      position: absolute;
+      bottom: 9px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent-sage);
+      pointer-events: none;
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-btn {
+      position: absolute;
+      background: transparent;
+      border: none;
+      color: var(--ink-main);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      border-radius: 50%;
+      transition: color 0.15s ease, transform 0.12s ease;
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-btn:hover {
+      color: var(--accent-terra);
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-prev {
+      left: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .max-widget-hualien-ipod .mw-wheel-prev:active {
+      transform: translateY(-50%) scale(0.9);
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-next {
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .max-widget-hualien-ipod .mw-wheel-next:active {
+      transform: translateY(-50%) scale(0.9);
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-center {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #F5F1EA 0%, #E7E0D5 100%);
+      border: 1px solid #CFC7B9;
+      color: var(--ink-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 1px 3px rgba(30, 29, 27, 0.1);
+      transition: all 0.15s ease;
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-center:hover {
+      background: var(--accent-terra);
+      border-color: var(--accent-terra);
+      color: #FFFFFF;
+    }
+
+    .max-widget-hualien-ipod .mw-wheel-center:active {
+      transform: scale(0.94);
+    }
+
+    @media (max-width: 639px) {
+      .max-widget-hualien-ipod {
+        padding: 15px 14px;
+      }
+      .max-widget-hualien-ipod .mw-hi-split {
+        grid-template-columns: 1fr;
+      }
+      .max-widget-hualien-ipod .mw-hi-video-wrap {
+        min-height: 205px;
+        aspect-ratio: 16 / 9;
+      }
+      .max-widget-hualien-ipod .mw-ipod-body {
+        max-width: 260px;
+        width: 100%;
+        margin: 0 auto;
+      }
+    }
+  </style>
+
+  <div class="mw-hi-header">
+    <div class="mw-hi-eyebrow" data-role="eyebrow"></div>
+    <h3 class="mw-hi-title" data-role="title"></h3>
+    <p class="mw-hi-desc" data-role="description"></p>
+  </div>
+
+  <div class="mw-hi-split">
+    <div class="mw-hi-video-card">
+      <div class="mw-hi-video-wrap" data-role="video-wrap"></div>
+      <div class="mw-hi-video-footer">
+        <span class="mw-hi-video-dot"></span>
+        <span data-role="video-caption"></span>
+      </div>
+    </div>
+
+    <div class="mw-ipod-body">
+      <div class="mw-ipod-screen">
+        <div class="mw-ipod-statusbar">
+          <span class="mw-ipod-year-strip">
+            <span class="mw-ipod-dot"></span>
+            <span data-role="year-text">2024</span>
+          </span>
+          <span data-role="ep-counter">1 / 4</span>
+        </div>
+
+        <div class="mw-ipod-viewport">
+          <div class="mw-ipod-track" data-role="ipod-track"></div>
+        </div>
+      </div>
+
+      <div class="mw-ipod-wheel-wrap">
+        <div class="mw-ipod-wheel">
+          <span class="mw-wheel-label-top">SPOTIFY</span>
+
+          <button type="button" class="mw-wheel-btn mw-wheel-prev" data-role="btn-prev" aria-label="上一集">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+          </button>
+
+          <button type="button" class="mw-wheel-center" data-role="btn-play" aria-label="前往 Spotify 收聽此集">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg>
+          </button>
+
+          <button type="button" class="mw-wheel-btn mw-wheel-next" data-role="btn-next" aria-label="下一集">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+          </button>
+
+          <span class="mw-wheel-label-bot">PODCAST</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById('mwHualienIpod');
+      if (!root) return;
+
+      // ========================================================
+      // 【純資料設定區】封面放進 GitHub images/ 資料夾，連結指向官方 Spotify
+      // ========================================================
+      var HUALIEN_IPOD = {
+        eyebrow: 'BILINGUAL EDUCATION & AUDIO ARCHIVE',
+        title: '花蓮英語力培力計畫｜影像紀實與雙語 Podcast',
+        description: '深入花蓮校園與社區推動雙語敘事，帶領學員從生活英語開口、撰寫雙語腳本，到實際進錄音室製作在地廣播節目。',
+        youtubeUrl: 'https://www.youtube.com/watch?v=SpCRwaViwJM',
+        videoCaption: '花蓮英語力專案紀實影片',
+        yearText: '年度雙語podcast',
+        episodes: [
+          {
+            title: '2024｜跟著老師遊花蓮',
+            coverUrl: './images/2024podcast.webp', // 放入你的封面圖路徑，例如 './images/pod-01.webp'
+            spotifyUrl: 'https://open.spotify.com/episode/2ztVXzS2PjRKzv0KoTY5c0'
+          },
+          {
+            title: '2025｜聽見花蓮：聲音裡的英語與旅行',
+            coverUrl: './images/winniepodcast.webp',
+            spotifyUrl: 'https://open.spotify.com/episode/02hhgihyru88QcTEkXM3UQ?si=e5e6d24089b1483e'
+          },
+          {
+            title: '2026｜聽見花蓮：聲音裡的英語與旅行',
+            coverUrl: './images/winniepodcast.webp',
+            spotifyUrl: 'https://open.spotify.com/episode/22j70gnD6D9W78dWn7o2CT?si=552e791b8aa04af3'
+          },
+          {
+            title: '每日一句(後2年中廣放送)',
+            coverUrl: './images/Daily_Hualien.webp',
+            spotifyUrl: 'https://open.spotify.com/episode/47eEB0NE8yazJEcuYQiVo0?si=72aa0a9c5c5d4b47'
+          }
+        ]
+      };
+
+      var currentIndex = 0;
+      var total = HUALIEN_IPOD.episodes.length;
+
+      var trackEl = root.querySelector('[data-role="ipod-track"]');
+      var counterEl = root.querySelector('[data-role="ep-counter"]');
+      var btnPlay = root.querySelector('[data-role="btn-play"]');
+      var btnPrev = root.querySelector('[data-role="btn-prev"]');
+      var btnNext = root.querySelector('[data-role="btn-next"]');
+
+      var spotifyIconSvg = '<svg width="11" height="11" viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>';
+
+      function escapeHtml(str) {
+        return String(str || '').replace(/[&<>"']/g, function (m) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m];
+        });
+      }
+
+      function parseYoutubeId(url) {
+        if (!url) return '';
+        var match = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/);
+        return match ? match[1] : '';
+      }
+
+      function render() {
+        root.querySelector('[data-role="eyebrow"]').textContent = HUALIEN_IPOD.eyebrow;
+        root.querySelector('[data-role="title"]').textContent = HUALIEN_IPOD.title;
+        root.querySelector('[data-role="description"]').textContent = HUALIEN_IPOD.description;
+        root.querySelector('[data-role="video-caption"]').textContent = HUALIEN_IPOD.videoCaption;
+        root.querySelector('[data-role="year-text"]').textContent = HUALIEN_IPOD.yearText;
+
+        var videoWrap = root.querySelector('[data-role="video-wrap"]');
+        var ytId = parseYoutubeId(HUALIEN_IPOD.youtubeUrl);
+        if (ytId) {
+          videoWrap.innerHTML =
+            '<iframe src="https://www.youtube.com/embed/' + ytId + '?rel=0" ' +
+            'title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+        } else {
+          videoWrap.innerHTML =
+            '<div class="mw-hi-placeholder">' +
+              '<span class="mw-hi-placeholder-tag">YOUTUBE VIDEO</span>' +
+              '<div>請於 HUALIEN_IPOD.youtubeUrl 貼上影片連結</div>' +
+            '</div>';
+        }
+
+        trackEl.innerHTML = '';
+        HUALIEN_IPOD.episodes.forEach(function (ep, idx) {
+          var slide = document.createElement('div');
+          slide.className = 'mw-ipod-slide';
+
+          var artHtml = ep.coverUrl
+            ? '<img src="' + escapeHtml(ep.coverUrl) + '" alt="' + escapeHtml(ep.title) + '" />'
+            : '<div class="mw-ipod-art-fallback">EP 0' + (idx + 1) + '</div>';
+
+          slide.innerHTML =
+            '<div class="mw-ipod-art">' + artHtml + '</div>' +
+            '<div class="mw-ipod-ep-title" title="' + escapeHtml(ep.title) + '">' + escapeHtml(ep.title) + '</div>' +
+            '<a class="mw-ipod-spotify-badge" href="' + escapeHtml(ep.spotifyUrl) + '" target="_blank" rel="noopener noreferrer">' +
+              spotifyIconSvg + '<span>在 Spotify 收聽 ↗</span>' +
+            '</a>';
+
+          trackEl.appendChild(slide);
+        });
+
+        counterEl.textContent = '1 / ' + total;
+      }
+
+      function goToSlide(index) {
+        if (total === 0) return;
+        currentIndex = (index + total) % total;
+        trackEl.style.transform = 'translateX(-' + (currentIndex * 100) + '%)';
+        counterEl.textContent = (currentIndex + 1) + ' / ' + total;
+      }
+
+      btnPlay.addEventListener('click', function () {
+        var ep = HUALIEN_IPOD.episodes[currentIndex];
+        if (ep && ep.spotifyUrl) {
+          window.open(ep.spotifyUrl, '_blank', 'noopener,noreferrer');
+        }
+      });
+
+      btnPrev.addEventListener('click', function () {
+        goToSlide(currentIndex - 1);
+      });
+
+      btnNext.addEventListener('click', function () {
+        goToSlide(currentIndex + 1);
+      });
+
+      render();
+    })();
+  </script>
+</div>
